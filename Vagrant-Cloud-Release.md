@@ -1,4 +1,4 @@
-Follow the [steps](https://github.com/edina/fieldtrip-open/blob/master/docs/VAGRANT.md) for installing late vagrant version.
+Follow the [steps](https://github.com/edina/fieldtrip-open/blob/master/docs/VAGRANT.md) for installing the latest vagrant version.
 
 Then login to vbox by:
 `vagrant sh`

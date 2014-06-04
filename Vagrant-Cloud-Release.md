@@ -10,6 +10,6 @@ Rerun the vbox with the new name:
 Finally, package it to a vbox by running:
 `vagrant package --base ubuntu32`
 After it finishes, vagrant will provide you with a path of the packaged vbox that needs to be uploaded to the right server:
-scp <local path of packaged vbox> <user>@<domain>:~/dist/vms/32/<version>/package.box
+`scp <local path of packaged vbox> <user>@<domain>:~/dist/vms/32/<version>/package.box'
 
 Finally go to [VagrantCloud](https://vagrantcloud.com/) make a new release and add the self-hosted url of the new released vbox.

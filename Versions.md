@@ -9,7 +9,7 @@
 ## FTOSM
 | Version | FT Open | Project | pcapi | android | ios |
 |---------|---------|---------|-------|---------|-----|
-| 1.0.0 | master | master  | 1.3  | | |
+| 1.0     | master | master  | 1.3  | | |
 
 ## Cobweb
 | Version | FT Open | Project | pcapi | android | ios |

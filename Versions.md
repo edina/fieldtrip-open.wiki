@@ -19,7 +19,7 @@
 ## Spatial Memories
 | Version | FT Open          | Project | pcapi | android | ios |
 |---------|------------------|---------|-------|---------|-----|
-| ?       | spatial-memories | master  | 1.3   | n/a     | ?   |
+| ?       | spatial-memories | master  | 1.3   | n/a     |     |
 
 ## BotaniTours
 | Version | FT Open          | Project | pcapi | android | ios |

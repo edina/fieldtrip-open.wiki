@@ -15,3 +15,13 @@
 | Version | FT Open | Project | pcapi | android | ios |
 |---------|---------|---------|-------|---------|-----|
 | ? | master | master  | 1.3  | | |
+
+## Spatial Memories
+| Version | FT Open          | Project | pcapi | android | ios |
+|---------|------------------|---------|-------|---------|-----|
+| ?       | spatial-memories | master  | 1.3   | n/a     | ?   |
+
+## BotaniTours
+| Version | FT Open          | Project | pcapi | android      | ios |
+|---------|------------------|---------|-------|--------------|-----|
+| 0.0.2   | botanitours      | master  | n/a   | not released | ?   |

@@ -11,7 +11,7 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
          "coordinates": []
     },
     "properties": {
-        "form": "<form name>",
+        "form": "<form name>.edtr",
         "fields": [],
         "timestamp": "timestamp"
     }

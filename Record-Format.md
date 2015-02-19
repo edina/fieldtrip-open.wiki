@@ -3,18 +3,18 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
 ```
 
 {
-   “type”: “Feature”,
-    “name”: “<some name>”,
-     “id”: “<some unique id>”,
-     “geometry”: {
-         “type”: “Point”,
-         “coordinates”: []
-     },
-     “properties”: {
-           “form”: “<form name>”,
-           “fields”: [],
-           “timestamp”: “timestamp”
-      }
+    "type": "Feature",
+    "name": "<some name>",
+    "id": "<some unique id>",
+    "geometry": {
+        "type": "Point",
+         "coordinates”: []
+    },
+    "properties": {
+        "form": "<form name>",
+        "fields": [],
+        "timestamp": "timestamp"
+    }
 }
 
 ```

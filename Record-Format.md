@@ -7,7 +7,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | :---- | :------| :-----|:----|
 | type | string | true | Will always be "Feature" |
 | [geometry](#user-content-geometry) | object | true | |
-| properties | object | true | |
+| [properties](#user-content-properties) | object | true | |
 
 #### Example
 ```
@@ -30,6 +30,33 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 {
     "type": "Point",
     "coordinates": [-3.186693670396864, 55.93634725525547]
+}
+```
+### Properties
+
+| Name | Type | Mandatory | Notes |
+| :---- |:------|:-----|:----|
+| editor | string | true | Name of the form that created this record |
+| timestamp | date | true | In UTC YYYY-MM-ddTHH:mm:ss.SSSZ |
+| field | array of objects | false |  |
+
+#### Example
+```
+{
+    "editor": "audio.edtr",
+    "timestamp": "2015-02-19T10:19:23.176Z",
+    "fields": [
+        {
+            "id": "fieldcontain-audio-1",
+            "val": "audio67.m4a",
+            "label": "Audio"
+        },
+        {
+            "id": "fieldcontain-textarea-1",
+            "val": "blah",
+            "label": "Description"
+        }
+    ]
 }
 ```
 

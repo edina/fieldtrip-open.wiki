@@ -6,21 +6,30 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | Name | Type | Mandatory | Notes |
 | ---- |------|-----|----|
 | type | string | true | Will always be "Feature" |
+| geometry | object | true | |
+| properties | object | true | |
 
+#### Example
 ```
 {
     "type": "Feature",
-    "geometry": {
-        "type": "Point",
-        "coordinates": [<lon>, <lat>]
-    },
-    "properties": {
-        "editor": "<string>.edtr",
-        "fields": [<field>],
-        "timestamp": "YYYY-MM-ddTHH:mm:ss.SSSZ"
-    }
+    "geometry": <geometry>,
+    "properties": <properties>
 }
+
+### Geometry
+
+| Name | Type | Mandatory | Notes |
+| ---- |------|-----|----|
+| type | string | true | Will always be "Point" |
+| coordinates | array of floats | true | First element is longitutd, second latitude and, optionaly, the third altitude |
+
 ```
+#### Example
+{
+    "type": "Point",
+    "coordinates": [-3.186693670396864, 55.93634725525547]
+}
 
 ### Field
 ```
@@ -31,7 +40,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 }
 ```
 
-### Example
+### Full Example
 The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it where you can see that the record was extended with an id, a name, some extra properties and a decision tree schema:
 
 ```

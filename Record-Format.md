@@ -8,7 +8,7 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
     "id": "<some unique id>",
     "geometry": {
         "type": "Point",
-         "coordinates”: []
+         "coordinates": []
     },
     "properties": {
         "form": "<form name>",

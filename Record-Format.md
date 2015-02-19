@@ -3,7 +3,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 
 ### Record
 
-|| name || type || mandatory ||  notes ||
+| Name | Type | Mandatory | Notes |
 | type | string | true | Will always be "Feature" |
 
 ```

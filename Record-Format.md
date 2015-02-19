@@ -19,7 +19,7 @@
 ### Field
 ```
 {
-    "id": "fieldcontain-<field-type>-<count>",
+    "id": <string>,
     "val": <string>,
     "label": <string>
 }

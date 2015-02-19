@@ -1,22 +1,30 @@
-The FTOpen will follow now a new record format. It will follow the geojson schema. Here's an example of it:
+# Fieldtrip Open Annotation/Record Format
 
+## Record
 ```
-
 {
     "type": "Feature",
     "geometry": {
         "type": "Point",
-         "coordinates": []
+        "coordinates": [<lon>, <lat>]
     },
     "properties": {
-        "editor": "<form name>.edtr",
+        "editor": "<string>.edtr",
         "fields": [<field>],
         "timestamp": "YYYY-MM-ddTHH:mm:ss.SSSZ"
     }
 }
 
+## Field
+```
+{
+    "id": "fieldcontain-<field-type>-<count>",
+    "val": <string>,
+    "label": <string>
+}
 ```
 
+```
 The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it where you can see that the record was extended with an id, a name, some extra properties and a decision tree schema:
 
 ```

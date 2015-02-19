@@ -1,6 +1,6 @@
-# Fieldtrip Open Annotation/Record Format
+## Fieldtrip Open Annotation/Record Format
 
-## Record
+### Record
 ```
 {
     "type": "Feature",
@@ -15,7 +15,7 @@
     }
 }
 
-## Field
+### Field
 ```
 {
     "id": "fieldcontain-<field-type>-<count>",
@@ -24,7 +24,7 @@
 }
 ```
 
-```
+### Example
 The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it where you can see that the record was extended with an id, a name, some extra properties and a decision tree schema:
 
 ```

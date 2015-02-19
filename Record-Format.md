@@ -22,7 +22,18 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
 The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it:
 
 ```
-"fields": [
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -4.050070700000027,
+            52.527896999999925
+        ]
+    },
+    "properties": {
+        "editor": "Land Cover Wales.edtr",
+        "fields": [
             {
                 "id": "fieldcontain-image-1",
                 "val": "1424166980538.jpg",
@@ -74,5 +85,9 @@ The way the application is built you can extend the record or add fields that ha
         "comp_bar": "",
         "temp": "",
         "press": "",
-        "timestamp": "2015-02-17T09:57:46.157Z
+        "timestamp": "2015-02-17T09:57:46.157Z"
+    },
+    "name": "CL1 - sandy estuary",
+    "id": "_7m80i5gia"
+}
 ```

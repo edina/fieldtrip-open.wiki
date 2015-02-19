@@ -6,7 +6,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | Name | Type | Mandatory | Notes |
 | ---- |------|-----|----|
 | type | string | true | Will always be "Feature" |
-| geometry | object | true | |
+| [geometry](#Geometry) | object | true | |
 | properties | object | true | |
 
 #### Example
@@ -23,7 +23,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | Name | Type | Mandatory | Notes |
 | ---- |------|-----|----|
 | type | string | true | Will always be "Point" |
-| coordinates | array of floats | true | First element is longitutd, second latitude and, optionally, the third altitude |
+| coordinates | array of floats | true | First element is longitute, second latitude and, optionally, the third altitude |
 
 #### Example
 ```

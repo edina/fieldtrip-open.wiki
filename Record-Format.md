@@ -10,8 +10,8 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
     },
     "properties": {
         "editor": "<form name>.edtr",
-        "fields": [],
-        "timestamp": "timestamp"
+        "fields": [<field>],
+        "timestamp": "YYYY-MM-ddTHH:mm:ss.SSSZ"
     }
 }
 

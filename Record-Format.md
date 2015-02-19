@@ -18,3 +18,61 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
 }
 
 ```
+
+The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it:
+
+```
+"fields": [
+            {
+                "id": "fieldcontain-image-1",
+                "val": "1424166980538.jpg",
+                "label": "Take"
+            },
+            {
+                "id": "fieldcontain-dtree-1",
+                "label": "Decision tree",
+                "dtree": [
+                    {
+                        "id": "root",
+                        "answer": {
+                            "value": "2.0.0",
+                            "id": "2.0.0"
+                        }
+                    },
+                    {
+                        "id": "2.0.0",
+                        "answer": {
+                            "value": "2.2.0",
+                            "id": "2.2.0"
+                        }
+                    },
+                    {
+                        "id": "2.2.0",
+                        "answer": {
+                            "value": "2.2.2",
+                            "id": "2.2.2"
+                        }
+                    },
+                    {
+                        "id": "2.2.2",
+                        "answer": {
+                            "value": "2.2.2.3",
+                            "id": "__end__"
+                        }
+                    }
+                ],
+                "val": "2.0.0, 2.2.0, 2.2.2, 2.2.2.3"
+            }
+        ],
+        "title": "Land Cover Wales",
+        "pos_sat": "",
+        "pos_acc": 10,
+        "pos_tech": "",
+        "dev_os": "",
+        "cam_hoz": "",
+        "cam_vert": "",
+        "comp_bar": "",
+        "temp": "",
+        "press": "",
+        "timestamp": "2015-02-17T09:57:46.157Z
+```

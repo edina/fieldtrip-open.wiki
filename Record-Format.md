@@ -1,4 +1,5 @@
 ## Fieldtrip Open Record Format
+This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record format before FTGB < 1.5 see [pacpi docs](https://github.com/edina/pcapi/blob/master/docs/PC_design_1_3.odt).
 
 ### Record
 ```

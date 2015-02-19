@@ -1,4 +1,4 @@
-## Fieldtrip Open Annotation/Record Format
+## Fieldtrip Open Record Format
 
 ### Record
 ```

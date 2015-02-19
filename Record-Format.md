@@ -37,7 +37,7 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 | :---- |:------|:-----|:----|
 | editor | string | true | Name of the form that created this record |
 | timestamp | date | true | Record creation time in UTC, e.g: YYYY-MM-ddTHH:mm:ss.SSSZ |
-| fields | array of [fields](#user-content-field) | false |  |
+| [fields](#user-content-field) | array of objects | false |  |
 
 #### Example
 ```

@@ -17,7 +17,7 @@ The FTOpen will follow now a new record format. It will follow the geojson schem
 
 ```
 
-The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it:
+The way the application is built you can extend the record or add fields that have to do with a decision tree. Here's an example of it where you can see that the record was extended with an id, a name, some extra properties and a decision tree schema:
 
 ```
 {

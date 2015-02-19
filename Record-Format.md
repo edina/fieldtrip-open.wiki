@@ -22,9 +22,8 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | Name | Type | Mandatory | Notes |
 | ---- |------|-----|----|
 | type | string | true | Will always be "Point" |
-| coordinates | array of floats | true | First element is longitutd, second latitude and, optionaly, the third altitude |
+| coordinates | array of floats | true | First element is longitutd, second latitude and, optionally, the third altitude |
 
-```
 #### Example
 {
     "type": "Point",

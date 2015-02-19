@@ -44,18 +44,7 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 {
     "editor": "audio.edtr",
     "timestamp": "2015-02-19T10:19:23.176Z",
-    "fields": [
-        {
-            "id": "fieldcontain-audio-1",
-            "val": "audio67.m4a",
-            "label": "Audio"
-        },
-        {
-            "id": "fieldcontain-textarea-1",
-            "val": "blah",
-            "label": "Description"
-        }
-    ]
+    "fields": [<field>]
 }
 ```
 
@@ -69,9 +58,9 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 #### Example
 ```
 {
-    "id": <string>,
-    "val": <string>,
-    "label": <string>
+    "id": "fieldcontain-textarea-1",
+    "val": "blah",
+    "label": "Description"
 }
 ```
 

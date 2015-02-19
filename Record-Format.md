@@ -38,7 +38,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | :---- |:------|:-----|:----|
 | editor | string | true | Name of the form that created this record |
 | timestamp | date | true | In UTC YYYY-MM-ddTHH:mm:ss.SSSZ |
-| field | array of objects | false |  |
+| fields | array of [fields](#user-content-field) | false |  |
 
 #### Example
 ```
@@ -61,6 +61,13 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 ```
 
 ### Field
+| Name | Type | Mandatory | Notes |
+| :---- |:------|:-----|:----|
+| id | string | true |  |
+| val | string | true |  |
+| label | string | true |  |
+
+#### Example
 ```
 {
     "id": <string>,

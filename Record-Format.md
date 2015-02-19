@@ -4,6 +4,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 ### Record
 | Name | Type | Mandatory | Notes |
 | :---- | :------| :-----|:----|
+| name | string | true | Taken from the title of the form |
 | type | string | true | Will always be "Feature" |
 | [geometry](#user-content-geometry) | object | true | |
 | [properties](#user-content-properties) | object | true | |
@@ -11,6 +12,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 #### Example
 ```
 {
+    "name": "my record",
     "type": "Feature",
     "geometry": <geometry>,
     "properties": <properties>
@@ -34,7 +36,6 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 ### Properties
 | Name | Type | Mandatory | Notes |
 | :---- |:------|:-----|:----|
-| name | string | true | Taken from the title of the form |
 | editor | string | true | Name of the form that created this record |
 | timestamp | date | true | Record creation time in UTC, e.g: YYYY-MM-ddTHH:mm:ss.SSSZ |
 | fields | array of [fields](#user-content-field) | false |  |
@@ -42,7 +43,6 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 #### Example
 ```
 {
-    "name": "my record",
     "editor": "audio.edtr",
     "timestamp": "2015-02-19T10:19:23.176Z",
     "fields": [
@@ -79,31 +79,27 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 ### Full Example
 ```
 {
+    "name": "my record",
     "type": "Feature",
     "geometry": {
         "type": "Point",
         "coordinates": [-3.186693670396864, 55.93634725525547, 100]
     },
     "properties": {
-        "name": "my record"
         "editor": "myform.edtr",
         "timestamp": "2015-02-17T09:57:46.157Z",
-        "properties": {
-            "editor": "audio.edtr",
-            "timestamp": "2015-02-19T10:19:23.176Z",
-            "fields": [
-                {
-                    "id": "fieldcontain-audio-1",
-                    "val": "audio67.m4a",
-                    "label": "Audio"
-                },
-                {
-                    "id": "fieldcontain-textarea-1",
-                    "val": "blah",
-                    "label": "Description"
-                }
-            ]
-        }
+        "fields": [
+            {
+                "id": "fieldcontain-audio-1",
+                "val": "audio67.m4a",
+                "label": "Audio"
+            },
+            {
+                "id": "fieldcontain-textarea-1",
+                "val": "blah",
+                "label": "Description"
+            }
+        ]
     }
 }
 ```

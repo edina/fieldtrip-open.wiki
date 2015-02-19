@@ -16,6 +16,7 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
     "geometry": <geometry>,
     "properties": <properties>
 }
+```
 
 ### Geometry
 
@@ -25,10 +26,12 @@ This is the FT Open format used buy COBWEB and FTGB >=1.5.  For the record forma
 | coordinates | array of floats | true | First element is longitutd, second latitude and, optionally, the third altitude |
 
 #### Example
+```
 {
     "type": "Point",
     "coordinates": [-3.186693670396864, 55.93634725525547]
 }
+```
 
 ### Field
 ```

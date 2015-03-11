@@ -3,6 +3,7 @@
 ```
 editors/
        private/
+              // code for coloring
               <span style="color: green"> Some green text </span>
               <name>/
                     form.edtr (json?)

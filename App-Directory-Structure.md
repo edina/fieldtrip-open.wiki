@@ -3,8 +3,7 @@
 ```
 editors/
        private/
-              // code for coloring
-              <span style="color: green"> Some green text </span>
+              /* proposed for FTGB 1.6 */
               <name>/
                     form.edtr (json?)
                     decisiontree.json
@@ -12,6 +11,7 @@ editors/
                     optionimage.jpg
                     mylayer.kml
                     mylayer.mbtiles
+              /* end */
        public/
 
 assets/

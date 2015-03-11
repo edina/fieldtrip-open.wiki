@@ -3,6 +3,13 @@
 ```
 editors/
        private/
+              <name>/
+                    form.edtr (json?)
+                    decisiontree.json
+                    help.html
+                    optionimage.jpg
+                    mylayer.kml
+                    mylayer.mbtiles
        public/
 
 assets/
@@ -16,7 +23,7 @@ features/
 ```
 
 ## Notes
-* editors -
+* editors - forms
 * assets - should contain, where possible, synced and unsyced records
 * mapcache - offline map tiles
-* features - mbtiles etc
+* features - mbtiles, kml, geofences etc

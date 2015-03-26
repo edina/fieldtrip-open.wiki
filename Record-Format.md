@@ -52,7 +52,7 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 | Name | Type | Mandatory | Notes |
 | :---- |:------|:-----|:----|
 | id | string | true |  |
-| val | string | true |  |
+| val | string | false |  |
 | label | string | true |  |
 
 #### Example

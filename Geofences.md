@@ -5,7 +5,15 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 
 ## Format
 
-### Point and radius
+#### Properties:
+* id: an unique identifier, uuid format is recommended.
+* radius: the radius in meters where the geofence could be triggered.
+* events: an array of events what will trigger the geofence
+  * ENTER
+  * EXIT
+  * DWELL
+
+### Point
 
 ``` json
 {
@@ -13,7 +21,7 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
   "properties": {
     "id": "dc9e23be-85c2-4c82-950d-086ef4b3ed06",
     "radius": 200,
-    "events": ["enter", "exit"],
+    "events": ["ENTER", "EXIT"],
     "notification": {
       "id": "landmark-1",
       "title": "Old College",

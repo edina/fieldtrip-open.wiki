@@ -6,7 +6,7 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 ## Format
 
 #### Properties:
-* id: an unique identifier, uuid format is recommended.
+* id: an unique identifier, [uuid](http://tools.ietf.org/html/rfc4122) format is recommended.
 * radius: the radius in meters where the geofence could be triggered.
 * events: an array of events what will trigger the geofence
   * ENTER
@@ -23,7 +23,7 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
     "radius": 200,
     "events": ["ENTER", "EXIT"],
     "notification": {
-      "id": "landmark-1",
+      "id": 1,
       "title": "Old College",
       "text": "You are close to the Old College"
     }

@@ -5,9 +5,9 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 
 ### Status*
 
-Platform   | Region   | Accuracy**| Maximum   |
+Platform   | Region   | Typical Accuracy**| Maximum   |
 -----------|----------|-----------|-----------| 
-Android    | Circular |       n/a | unlimited |
+Android    | Circular |   100m | unlimited |
 iOS        | Circular |      200m |        20 |
 
 \* April 2015  
@@ -54,4 +54,6 @@ As the geofences are geographic features a simple way to represent them is using
 ### Polygon
 
 
-
+## References
+* https://developer.android.com/training/location/geofencing.html
+* https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/RegionMonitoring/RegionMonitoring.html

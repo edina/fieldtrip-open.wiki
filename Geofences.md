@@ -15,7 +15,7 @@ iOS        | Circular |      200m |        20 |
 
 ## Format
 
-As the geofences are geographic features a simple way to represent them is using [geojson](http://geojson.org/)
+As the geofences are geographic features a simple way to represent them is using [geojson](http://geojson.org/) with a set of custom properties.
 
 #### Properties:
 * id: an unique identifier, [uuid](http://tools.ietf.org/html/rfc4122) format is recommended.
@@ -54,3 +54,4 @@ As the geofences are geographic features a simple way to represent them is using
 ## References
 * https://developer.android.com/training/location/geofencing.html
 * https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/RegionMonitoring/RegionMonitoring.html
+* https://developer.android.com/reference/com/google/android/gms/location/Geofence.Builder.html

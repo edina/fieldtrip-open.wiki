@@ -8,10 +8,11 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 Platform   | Region   | Typical Accuracy**| Maximum   | Time expiration |
 -----------|----------|-----------|-----------| ------------|
 Android    | Circular |   100m | unlimited | yes |
-iOS        | Circular |      200m |        20 | no |
+iOS        | Circular |      200m |        20*** | no |
 
 \* April 2015  
-\** Wifi and cell networks are the preferred methods to update the location passively.
+\** Wifi and cell networks are the preferred methods to update the location passively.  
+\*** 20 regions can be monitored at a time if more needed the app has to handle this limitation unloading and loading the closest 20 regions dynamically.
 
 ## Format
 

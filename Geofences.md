@@ -11,7 +11,7 @@ Android    | Circular |   100m | unlimited |
 iOS        | Circular |      200m |        20 |
 
 \* April 2015  
-\** Without requesting manually a location update
+\** Wifi and cell networks are the preferred methods to update the location passively.
 
 ## Format
 

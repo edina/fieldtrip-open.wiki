@@ -10,8 +10,7 @@ Platform   | Region   | Accuracy**| Maximum   |
 Android    | Circular |       n/a | unlimited |
 iOS        | Circular |      200m |        20 |
 
-\* April 2015
-
+\* April 2015  
 \** Without requesting manually a location update
 
 ## Format

@@ -3,6 +3,17 @@ Geofences
 
 A location, a radius and which events trigger the geofence (enter, exit or dwell) are the minimum needed to set a geofence in addition to that a custom notification (title, description and optional data) is desirable.
 
+### Status*
+
+Platform   | Region   | Accuracy**| Maximum   |
+-----------|----------|-----------|-----------| 
+Android    | Circular |       n/a | unlimited |
+iOS        | Circular |      200m |        20 |
+
+\* April 2015.
+
+\** Without requesting manually a location update.
+
 ## Format
 
 As the geofences are geographic features a simple way to represent them is using [geojson](http://geojson.org/)

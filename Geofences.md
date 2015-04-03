@@ -5,10 +5,10 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 
 ### Status*
 
-Platform   | Region   | Typical Accuracy**| Maximum   |
------------|----------|-----------|-----------| 
-Android    | Circular |   100m | unlimited |
-iOS        | Circular |      200m |        20 |
+Platform   | Region   | Typical Accuracy**| Maximum   | Time expiration |
+-----------|----------|-----------|-----------| ------------|
+Android    | Circular |   100m | unlimited | yes |
+iOS        | Circular |      200m |        20 | no |
 
 \* April 2015  
 \** Wifi and cell networks are the preferred methods to update the location passively.

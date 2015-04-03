@@ -20,7 +20,7 @@ As the geofences are geographic features a simple way to represent them is using
 #### Properties:
 * id: an unique identifier, [uuid](http://tools.ietf.org/html/rfc4122) format is recommended.
 * radius: the radius in meters where the geofence could be triggered.
-* events: an array of events what will trigger the geofence any combination of ["ENTER", "EXIT", "DWELL"]
+* events: an array of events what will trigger the geofence, any combination of ["ENTER", "EXIT", "DWELL"]
 * notification
   * id a numeric id for the notification
   * title a title for the notification

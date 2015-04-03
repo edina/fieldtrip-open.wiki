@@ -10,9 +10,9 @@ Platform   | Region   | Accuracy**| Maximum   |
 Android    | Circular |       n/a | unlimited |
 iOS        | Circular |      200m |        20 |
 
-\* April 2015.
+\* April 2015
 
-\** Without requesting manually a location update.
+\** Without requesting manually a location update
 
 ## Format
 
@@ -39,7 +39,7 @@ As the geofences are geographic features a simple way to represent them is using
     "notification": {
       "id": 1,
       "title": "Old College",
-      "text": "You are close to the Old College"
+      "text": "You are near the Old College"
     }
   },
   "geometry": {

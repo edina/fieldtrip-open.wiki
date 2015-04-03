@@ -51,9 +51,6 @@ As the geofences are geographic features a simple way to represent them is using
 }
 ```
 
-### Polygon
-
-
 ## References
 * https://developer.android.com/training/location/geofencing.html
 * https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/RegionMonitoring/RegionMonitoring.html

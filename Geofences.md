@@ -5,6 +5,8 @@ A location, a radius and which events trigger the geofence (enter, exit or dwell
 
 ## Format
 
+As the geofences are geographic features a simple way to represent them is using [geojson](http://geojson.org/)
+
 #### Properties:
 * id: an unique identifier, [uuid](http://tools.ietf.org/html/rfc4122) format is recommended.
 * radius: the radius in meters where the geofence could be triggered.

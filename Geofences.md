@@ -40,6 +40,12 @@ As the geofences are geographic features a simple way to represent them is using
       "id": 1,
       "title": "Old College",
       "text": "You are near the Old College"
+      "action": {
+        "method": "open",
+        "params": {
+          "type": "editor",
+          "name": "oldcollege.edtr"
+        }
     }
   },
   "geometry": {

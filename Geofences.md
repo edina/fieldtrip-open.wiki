@@ -39,7 +39,7 @@ As the geofences are geographic features a simple way to represent them is using
     "notification": {
       "id": 1,
       "title": "Old College",
-      "text": "You are near the Old College"
+      "text": "You are near the Old College",
       "action": {
         "method": "open",
         "params": {

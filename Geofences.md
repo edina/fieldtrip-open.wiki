@@ -62,7 +62,6 @@ As the geofences are geographic features a simple way to represent them is using
   }
 }
 ```
-just wondering if we should encapsulate all these properties in a geofence wrapper property. Should id be seperate from record id?
 
 ## References
 * https://developer.android.com/training/location/geofencing.html

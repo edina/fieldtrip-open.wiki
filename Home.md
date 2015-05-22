@@ -1,1 +1,1 @@
-Welcome to the fieldtrip-open wiki!
+Fieldtrip-Open is a mobile mapping and data collection platform.

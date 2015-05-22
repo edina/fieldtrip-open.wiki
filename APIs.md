@@ -2,6 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [PCAPI](#pcapi)
+  - [1.3](#13)
+  - [1.4](#14)
 - [Record Format](#record-format)
   - [Record](#record)
     - [Example](#example)

@@ -13,7 +13,7 @@
     - [Removing Elements](#removing-elements)
     - [Generate HTML](#generate-html)
   - [Examples](#examples)
-- [Fieldtrip Open Plugins](#fieldtrip-open-plugins)
+- [Plugins](#plugins-1)
   - [Core Plugins](#core-plugins)
   - [Adding bespoke plugins](#adding-bespoke-plugins)
     - [javascript](#javascript)
@@ -21,6 +21,9 @@
       - [settings](#settings)
     - [stylesheet](#stylesheet)
   - [Release instructions](#release-instructions)
+    - [Install Dependencies](#install-dependencies)
+    - [Patch, Minor or Major](#patch-minor-or-major)
+    - [First Time Setup](#first-time-setup)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -173,7 +176,7 @@ fab generate_html
 * [Fieldtrip OSM](https://github.com/edina/fieldtrip-osm)
 * [Spatial Memories](https://github.com/edina/spatial-memories)
 
-# Fieldtrip Open Plugins
+# Plugins
 
 [Fieldtrip open](https://github.com/edina/fieldtrip-open) plugins allows projects to add functionality to the fieldtrip platform.
 
@@ -244,54 +247,69 @@ $('head').prepend('<link rel="stylesheet" href="plugins/<myplugin>/css/style.css
 
 ## Release instructions
 
-For releasing the app you need to install the packages first:
+### Install Dependencies
+
+For releasing the plugin you need to ensure the dependencies are first installed:
+
 ```
 npm install
 ```
-then there are 3 different versions to release: patch, minor, major. The commnad line below is using patch by default:
+
+### Patch, Minor or Major
+
+The default is to release incrementing the patch number:
+
 ```
 npm run release
 ```
+
 For minor/major:
+
 ```
 npm run release minor
 npm run release major
-```
-After running the command line you've been asked a round of questions that you need to respond yes apart from the last one which is about publishing the repo on npm. This needs to be answered yes if it hasn't been published before otherwise no.
 
-If you want to run the release without replying to all these answers you need to run:
+### Interactive Prompts
+
+```
+You will been asked a series of questions that you need to respond. E.g:
+
+```
+Release source repo
+[?] Show updated files? No
+[?] Commit (Release 0.7.2)? Yes
+[?] Tag (0.7.2)? Yes
+[?] Push? Tes
+[?] Publish "fieldtrip-sync" to npm? (y/N)
+```
+
+Commit, Tag and Push must be answered `Yes`.  Published should be answered `Yes` if the plugin has never before been register with npm.
+
+If you want to run the release non-interactively you can do:
+
 ```
 npm run release -- -n
 ```
 
-Now if you need to create a new fieldtrip plugin you need to add 2 packages in your devDependencies of your package.json either manually:
-```
-  "devDependencies": {
-    "jshint": "2.5.3",
-    "release-it": "0.0.15"
-  },
-```
+### First Time Setup
 
-or automatically:
+If you need to create a new fieldtrip plugin you need to add 2 packages in your devDependencies ofpackage.json:
+
 ```
 npm install --save-dev jshint
 npm install --save-dev release-it
 ```
 
-and then add this part of code in your scripts object:
+Then add this part of code in your scripts object:
+
 ```
 "lint": "node_modules/jshint/bin/jshint src/www/js/**.js",
 "release": "npm run lint && node_modules/release-it/bin/release.js"
 ```
 
-Finally a 3 more files need to be added:
+Add a .jshintrc and .release.json to root of repository:
 
-- .gitignore with content:
-```
-bower_components
-node_modules
-```
-- .jshintrc with content:
+- .jshintrc:
 ```
 {
     "camelcase": true,
@@ -321,7 +339,8 @@ node_modules
 }
 
 ```
-- .release.json with content:
+
+- .release.json:
 ```
 {
     "non-interactive": false,

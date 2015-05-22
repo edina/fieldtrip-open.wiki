@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Dependencies](#dependencies)
+  - [Python and NodeJS](#python-and-nodejs)
+  - [GNU Linux](#gnu-linux)
+    - [Debian / Ubuntu](#debian--ubuntu)
+  - [OSX](#osx)
+    - [Macports](#macports)
+    - [Brew](#brew)
+  - [Nodejs (preferably installed locally)](#nodejs-preferably-installed-locally)
+  - [Python modules](#python-modules)
+- [Target Platforms](#target-platforms)
+  - [Android](#android)
+  - [iOS](#ios)
+- [Desktop](#desktop)
+- [Install](#install)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Dependencies
 
 ### Python and NodeJS

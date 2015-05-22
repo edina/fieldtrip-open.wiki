@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [FTGB](#ftgb)
+- [FTOSM](#ftosm)
+- [Cobweb](#cobweb)
+- [Spatial Memories](#spatial-memories)
+- [BotaniTours](#botanitours)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## FTGB
 | Version | FT Open  | Project | pcapi | android       | ios |
 |---------|----------|---------|-------|---------------|-----|

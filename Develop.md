@@ -164,7 +164,7 @@ For a fuller example see: https://github.com/edina/spatial-memories/blob/master/
 The generate_html fabric task will need to be run after a change to templates or data files:
 
 ```
-fab generate_html
+$ fab generate_html
 ```
 
 ## Examples
@@ -251,7 +251,7 @@ $('head').prepend('<link rel="stylesheet" href="plugins/<myplugin>/css/style.css
 For releasing the plugin you need to ensure the dependencies are first installed:
 
 ```
-npm install
+$ npm install
 ```
 
 ### Patch, Minor or Major
@@ -259,14 +259,14 @@ npm install
 The default is to release incrementing the patch number:
 
 ```
-npm run release
+$ npm run release
 ```
 
 For minor/major:
 
 ```
-npm run release minor
-npm run release major
+$ npm run release minor
+$ npm run release major
 ```
 
 ### Interactive Prompts
@@ -287,7 +287,7 @@ Commit, Tag and Push must be answered `Yes`.  Publish should be answered `Yes` i
 If you want to run the release non-interactively you can do:
 
 ```
-npm run release -- -n
+$ npm run release -- -n
 ```
 
 ### First Time Set-up
@@ -295,8 +295,8 @@ npm run release -- -n
 If you need to create a new fieldtrip plugin you need to add 2 packages in your devDependencies section of package.json:
 
 ```
-npm install --save-dev jshint
-npm install --save-dev release-it
+$ npm install --save-dev jshint
+$ npm install --save-dev release-it
 ```
 
 Then add this part of code in your scripts object:

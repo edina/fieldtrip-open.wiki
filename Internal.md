@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [Geofences](#geofences)
-  - [Status*](#status)
+  - [Status](#status)
   - [Format](#format)
     - [Properties:](#properties)
   - [Point](#point)
@@ -21,7 +21,7 @@
 ## Geofences
 A location, a radius and which events trigger the geofence (enter, exit or dwell) are the minimum needed to set a geofence in addition to that a custom notification (title, description and optional data) is desirable.
 
-### Status*
+### Status
 
 Platform   | Region   | Typical Accuracy**| Maximum   | Time expiration |
 -----------|----------|-----------|-----------| ------------|

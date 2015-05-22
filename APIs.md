@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [PCAPI](#pcapi)
+- [Record Format](#record-format)
+  - [Record](#record)
+    - [Example](#example)
+  - [Geometry](#geometry)
+    - [Example](#example-1)
+  - [Properties](#properties)
+    - [Example](#example-2)
+  - [Field](#field)
+    - [Example](#example-3)
+  - [Full Example](#full-example)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## PCAPI
 
 See https://github.com/edina/pcapi/blob/master/docs/PC_design_1_3.odt

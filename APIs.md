@@ -14,6 +14,7 @@
   - [Field](#field)
     - [Example](#example-3)
   - [Full Example](#full-example)
+  - [Old Format](#old-format)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -117,6 +118,32 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
                 "label": "Description"
             }
         ]
+    }
+}
+```
+
+### Old Format
+
+The following is an example of the record format of Fieldtrip GB before 1.5:
+
+```
+{
+    "<record name>": {
+        "fields": [
+            {
+                "id": "<id>",
+                "val": "<value>",
+                "label": "<label>"
+             }
+        ],
+        "name": "<record name>",
+        "editor": "<editor>",
+        "timestamp": "<timestamp>",
+        "point": {
+            "lat": <latitude>,
+            "alt": <altitude>,
+            "lon": <longitude>
+        }
     }
 }
 ```

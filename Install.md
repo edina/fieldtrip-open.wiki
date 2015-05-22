@@ -1,6 +1,5 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Dependencies](#dependencies)
   - [Python and NodeJS](#python-and-nodejs)
@@ -11,10 +10,10 @@
     - [Brew](#brew)
   - [Nodejs (preferably installed locally)](#nodejs-preferably-installed-locally)
   - [Python modules](#python-modules)
-- [Target Platforms](#target-platforms)
-  - [Android](#android)
-  - [iOS](#ios)
-  - [Desktop](#desktop)
+  - [Target Platforms](#target-platforms)
+    - [Android](#android)
+    - [iOS](#ios)
+    - [Desktop](#desktop)
 - [Install](#install)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -64,16 +63,16 @@ sudo easy_install pip
 sudo pip install beautifulsoup4 configparser fabric html5lib jinja2 lxml requests
 ```
 
-## Target Platforms
+### Target Platforms
 
-### Android
+#### Android
 Add OSX and iOS sections to the dependencies doc
 
 [Android install](http://developer.android.com/sdk/index.html)
 
 Ensure the sdk tools and platforms-tools directories are in your path.
 
-### iOS
+#### iOS
 
 - [XCode](https://developer.apple.com/xcode/)
 - Command-line utilities for the iOS Simulator.
@@ -82,7 +81,7 @@ Ensure the sdk tools and platforms-tools directories are in your path.
   sudo npm install -g ios-sim ios-deploy
   ```
 
-### Desktop
+#### Desktop
 
 To run fieldtrip on a desktop browser the runtime www directory should be served from the root of the web server. On apache this can be achieved by setting up a virtualhost, e.g (for apache 2.2):
 

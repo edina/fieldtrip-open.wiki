@@ -1,5 +1,6 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Deploy](#deploy)
   - [Android](#android)
@@ -18,7 +19,7 @@
 
 ## Deploy
 
-The following will deploy the app onto a device plugged into a USB.
+The following will deploy the app onto a device plugged into the USB.
 
 ### Android
 

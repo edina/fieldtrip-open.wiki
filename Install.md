@@ -27,6 +27,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+To set up the development environment on GNU Linux or MAC, see [dependency notes](#dependencies). Alternatively, there is a Ubuntu VM preconfigured for Fieldtrip Open development, see [vagrant notes](#vagrant).
+
 ## Dependencies
 
 ### Python and NodeJS

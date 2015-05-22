@@ -14,7 +14,7 @@
 - [Target Platforms](#target-platforms)
   - [Android](#android)
   - [iOS](#ios)
-- [Desktop](#desktop)
+  - [Desktop](#desktop)
 - [Install](#install)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -82,7 +82,7 @@ Ensure the sdk tools and platforms-tools directories are in your path.
   sudo npm install -g ios-sim ios-deploy
   ```
 
-## Desktop
+### Desktop
 
 To run fieldtrip on a desktop browser the runtime www directory should be served from the root of the web server. On apache this can be achieved by setting up a virtualhost, e.g (for apache 2.2):
 

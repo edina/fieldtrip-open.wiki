@@ -121,12 +121,12 @@ features/
 
 ## Vagrant Cloud Release
 
-Follow the [steps](https://github.com/edina/fieldtrip-open/blob/master/docs/VAGRANT.md) for installing the latest vagrant version.
+Follow the [steps](https://github.com/edina/fieldtrip-open/wiki/Install#vagrant) for installing the latest vagrant version.
 
-Then login to vbox by:
+Then login to vbox with:
 `vagrant sh`
 
-Install the packages you'd like and logout. You should rename the virtual machine to ubuntu32 by stopping it:
+Install the packages you'd like included in the VM and logout. You should rename the virtual machine to ubuntu32 by stopping it:
 `vagrant suspend`
 Rerun the vbox with the new name:
 `vagrant up`

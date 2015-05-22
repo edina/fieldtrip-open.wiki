@@ -20,7 +20,7 @@
     - [templates](#templates)
       - [settings](#settings)
     - [stylesheet](#stylesheet)
-  - [Release instructions](#release-instructions)
+  - [Release Instructions](#release-instructions)
     - [Install Dependencies](#install-dependencies)
     - [Patch, Minor or Major](#patch-minor-or-major)
     - [First Time Setup](#first-time-setup)
@@ -271,8 +271,8 @@ npm run release major
 
 ### Interactive Prompts
 
-```
 You will been asked a series of questions that you need to respond to. E.g:
+
 ```
 Release source repo
 [?] Show updated files? No

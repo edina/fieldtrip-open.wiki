@@ -336,7 +336,6 @@ Add a .jshintrc and .release.json to root of repository:
     "jquery": true,
     "maxparams": "4"
 }
-
 ```
 
 - .release.json:

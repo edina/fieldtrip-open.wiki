@@ -1,49 +1,22 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Internal Directory Structure](#internal-directory-structure)
-- [Notes](#notes)
 - [Geofences](#geofences)
   - [Status*](#status)
   - [Format](#format)
     - [Properties:](#properties)
   - [Point](#point)
   - [References](#references)
+- [Internal Directory Structure](#internal-directory-structure)
+  - [Notes](#notes)
+- [Versions](#versions)
+  - [FTGB](#ftgb)
+  - [FTOSM](#ftosm)
+  - [Cobweb](#cobweb)
+  - [Spatial Memories](#spatial-memories)
+  - [BotaniTours](#botanitours)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Internal Directory Structure
-
-```
-editors/
-       private/
-              /* proposed for FTGB 1.6 */
-              <name>/
-                    form.edtr (json?)
-                    decisiontree.json
-                    help.html
-                    optionimage.jpg
-                    mylayer.kml
-                    mylayer.mbtiles
-              /* end */
-       public/
-
-assets/
-       images/
-       audio/
-       tracks/
-
-mapcache/
-
-features/
-```
-
-## Notes
-* editors - forms
-* assets - should contain, where possible, synced and unsyced records
-* mapcache - offline map tiles
-* features - mbtiles, kml, geofences etc
-
 
 ## Geofences
 A location, a radius and which events trigger the geofence (enter, exit or dwell) are the minimum needed to set a geofence in addition to that a custom notification (title, description and optional data) is desirable.
@@ -112,3 +85,65 @@ As the geofences are geographic features a simple way to represent them is using
 * https://developer.android.com/training/location/geofencing.html
 * https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/RegionMonitoring/RegionMonitoring.html
 * https://developer.android.com/reference/com/google/android/gms/location/Geofence.Builder.html
+
+## Internal Directory Structure
+
+```
+editors/
+       private/
+              /* proposed for FTGB 1.6 */
+              <name>/
+                    form.edtr (json?)
+                    decisiontree.json
+                    help.html
+                    optionimage.jpg
+                    mylayer.kml
+                    mylayer.mbtiles
+              /* end */
+       public/
+
+assets/
+       images/
+       audio/
+       tracks/
+
+mapcache/
+
+features/
+```
+
+### Notes
+* editors - forms
+* assets - should contain, where possible, synced and unsyced records
+* mapcache - offline map tiles
+* features - mbtiles, kml, geofences etc
+
+## Versions
+
+### FTGB
+| Version | FT Open  | Project | pcapi | android       | ios |
+|---------|----------|---------|-------|---------------|-----|
+| 1.5     | ftgb-1.5 | master  | 1.3   |               |     |
+| 1.4     | ftgb-1.4 | 1.4.7   | 1.3   | 1.4.7 (10407) | ?   |
+| 1.3     | n/a      | n/a     | 1.3   | 1.3.2 (132)   | ?   |
+| 1.2     | n/a      | n/a     | 1.2   | 1.2.7 (22)    | ?   |
+
+### FTOSM
+| Version | FT Open | Project | pcapi | android | ios |
+|---------|---------|---------|-------|---------|-----|
+| 1.0     | master | master  | 1.3  | | |
+
+### Cobweb
+| Version | FT Open | Project | pcapi | android | ios |
+|---------|---------|---------|-------|---------|-----|
+| ? | master | master  | 1.3  | | |
+
+### Spatial Memories
+| Version | FT Open          | Project | pcapi | android | ios |
+|---------|------------------|---------|-------|---------|-----|
+| ?       | spatial-memories | master  | 1.3   | n/a     |     |
+
+### BotaniTours
+| Version | FT Open          | Project | pcapi | android | ios |
+|---------|------------------|---------|-------|---------|-----|
+| 0.0.2   | botanitours      | master  | n/a   |         |     |

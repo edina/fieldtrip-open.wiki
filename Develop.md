@@ -244,8 +244,7 @@ Plugins can add a stylesheet by via javascript, e.g:
 $('head').prepend('<link rel="stylesheet" href="plugins/<myplugin>/css/style.css" type="text/css" />');
 ```
 
-
-## Release instructions
+## Release Instructions
 
 ### Install Dependencies
 
@@ -268,12 +267,12 @@ For minor/major:
 ```
 npm run release minor
 npm run release major
+```
 
 ### Interactive Prompts
 
 ```
-You will been asked a series of questions that you need to respond. E.g:
-
+You will been asked a series of questions that you need to respond to. E.g:
 ```
 Release source repo
 [?] Show updated files? No
@@ -283,7 +282,7 @@ Release source repo
 [?] Publish "fieldtrip-sync" to npm? (y/N)
 ```
 
-Commit, Tag and Push must be answered `Yes`.  Published should be answered `Yes` if the plugin has never before been register with npm.
+Commit, Tag and Push must be answered `Yes`.  Published should be answered `Yes` if the plugin has never before been registered with npm.
 
 If you want to run the release non-interactively you can do:
 
@@ -291,9 +290,9 @@ If you want to run the release non-interactively you can do:
 npm run release -- -n
 ```
 
-### First Time Setup
+### First Time Set-up
 
-If you need to create a new fieldtrip plugin you need to add 2 packages in your devDependencies ofpackage.json:
+If you need to create a new fieldtrip plugin you need to add 2 packages in your devDependencies section of package.json:
 
 ```
 npm install --save-dev jshint

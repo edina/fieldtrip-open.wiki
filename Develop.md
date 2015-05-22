@@ -282,7 +282,7 @@ Release source repo
 [?] Publish "fieldtrip-sync" to npm? (y/N)
 ```
 
-Commit, Tag and Push must be answered `Yes`.  Published should be answered `Yes` if the plugin has never before been registered with npm.
+Commit, Tag and Push must be answered `Yes`.  Publish should be answered `Yes` if the plugin has never before been registered with npm.
 
 If you want to run the release non-interactively you can do:
 
@@ -308,7 +308,7 @@ Then add this part of code in your scripts object:
 
 Add a .jshintrc and .release.json to root of repository:
 
-- .jshintrc:
+- .jshintrc
 ```
 {
     "camelcase": true,
@@ -338,7 +338,7 @@ Add a .jshintrc and .release.json to root of repository:
 }
 ```
 
-- .release.json:
+- .release.json
 ```
 {
     "non-interactive": false,

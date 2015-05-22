@@ -51,7 +51,7 @@ Ensure a tag/branch is defined for core, project and each cordova and fieldtrip 
 #### Perform Release
 
 ```
-fab release_android:beta=False
+$ fab release_android:beta=False
 ```
 
 This creates a signed app and copies apks to machines defined by hosts value in release section of config.ini.
@@ -67,3 +67,5 @@ This creates a signed app and copies apks to machines defined by hosts value in 
 Create a google group that is going to be your testers and add this community to your app inside the play store console.
 
 ### IOS
+
+TODO

@@ -19,10 +19,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Geofences
+# Geofences
 A location, a radius and which events trigger the geofence (enter, exit or dwell) are the minimum needed to set a geofence in addition to that a custom notification (title, description and optional data) is desirable.
 
-### Status
+## Status
 
 Platform   | Region   | Typical Accuracy**| Maximum   | Time expiration |
 -----------|----------|-----------|-----------| ------------|
@@ -33,11 +33,11 @@ iOS        | Circular |      200m |        20*** | no |
 \** Wifi and cell networks are the preferred methods to update the location passively.
 \*** 20 regions can be monitored at a time if more needed the app has to handle this limitation unloading and loading the closest 20 regions dynamically.
 
-### Format
+## Format
 
 As the geofences are geographic features a simple way to represent them is using [geojson](http://geojson.org/) with a set of custom properties.
 
-#### Properties:
+### Properties:
 * id: an unique identifier, [uuid](http://tools.ietf.org/html/rfc4122) format is recommended.
 * radius: the radius in meters where the geofence could be triggered.
 * events: an array of events what will trigger the geofence, any combination of ["ENTER", "EXIT", "DWELL"]
@@ -51,7 +51,7 @@ As the geofences are geographic features a simple way to represent them is using
       * type: type of the object for the action
       * name: the name of the object for the action
 
-### Point
+## Point
 
 ``` json
 {
@@ -82,12 +82,12 @@ As the geofences are geographic features a simple way to represent them is using
 }
 ```
 
-### References
+## References
 * https://developer.android.com/training/location/geofencing.html
 * https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/LocationAwarenessPG/RegionMonitoring/RegionMonitoring.html
 * https://developer.android.com/reference/com/google/android/gms/location/Geofence.Builder.html
 
-## Internal Directory Structure
+# Internal Directory Structure
 
 ```
 editors/
@@ -113,13 +113,13 @@ mapcache/
 features/
 ```
 
-### Notes
+## Notes
 * editors - forms
 * assets - should contain, where possible, synced and unsyced records
 * mapcache - offline map tiles
 * features - mbtiles, kml, geofences etc
 
-## Vagrant Cloud Release
+# Vagrant Cloud Release
 
 Follow the [steps](https://github.com/edina/fieldtrip-open/wiki/Install#vagrant) for installing the latest vagrant version.
 
@@ -137,9 +137,9 @@ After it finishes, vagrant will provide you with a path of the packaged vbox tha
 
 Finally go to [VagrantCloud](https://vagrantcloud.com/) make a new release and add the self-hosted url of the new released vbox.
 
-## Versions
+# Versions
 
-### FTGB
+## FTGB
 | Version | FT Open  | Project | pcapi | android       | ios |
 |---------|----------|---------|-------|---------------|-----|
 | 1.5     | ftgb-1.5 | master  | 1.3   |               |     |
@@ -147,22 +147,22 @@ Finally go to [VagrantCloud](https://vagrantcloud.com/) make a new release and a
 | 1.3     | n/a      | n/a     | 1.3   | 1.3.2 (132)   | ?   |
 | 1.2     | n/a      | n/a     | 1.2   | 1.2.7 (22)    | ?   |
 
-### FTOSM
+## FTOSM
 | Version | FT Open | Project | pcapi | android | ios |
 |---------|---------|---------|-------|---------|-----|
 | 1.0     | master | master  | 1.3  | | |
 
-### Cobweb
+## Cobweb
 | Version | FT Open | Project | pcapi | android | ios |
 |---------|---------|---------|-------|---------|-----|
 | ? | master | master  | 1.3  | | |
 
-### Spatial Memories
+## Spatial Memories
 | Version | FT Open          | Project | pcapi | android | ios |
 |---------|------------------|---------|-------|---------|-----|
 | ?       | spatial-memories | master  | 1.3   | n/a     |     |
 
-### BotaniTours
+## BotaniTours
 | Version | FT Open          | Project | pcapi | android | ios |
 |---------|------------------|---------|-------|---------|-----|
 | 0.0.2   | botanitours      | master  | n/a   |         |     |

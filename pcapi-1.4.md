@@ -75,6 +75,7 @@ fieldtripgb.edina.a.cuk/1.3/fs/<provider>/<userid>/<path>
 ### parameters
 
 | name     | details                     | mandatory|
+|----------|-----------------------------|----------|
 | provider | The storage provider to use | true     |
 | userid   | A token that allows the user to authenticate. This is provider dependent and is generated from the provider’s equivalent tokens (e.g. oAuth access tokens). See authentication. | true |
 | path     | The relative filesystem path pointing to a file or folder which will be appended to the user’s sandbox. | true |

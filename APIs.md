@@ -21,7 +21,7 @@
 ## PCAPI
 
 ### 1.3
-https://github.com/edina/pcapi/blob/master/docs/PC_design_1_3.odt
+https://github.com/edina/pcapi/blob/master/docs/PC_reference.odt
 
 ### 1.4
 TODO

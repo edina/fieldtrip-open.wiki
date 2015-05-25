@@ -198,24 +198,18 @@ A simple GET request returns all record files as a JSON array:
 curl localhost:8080/pcapi/records/dropbox/userid
 ```
 
-The optional filter argument will filter the returned list of records based on the following values:
+The optional ```filter``` argument will filter the returned list of records based on the following values:
 
-Where:
+#### arguments
 
-editor
+| name     | details                     | mandatory|
+|----------|-----------------------------|----------|
+| editor   | Filter based on editor id using the format filter=editor&id=myeditor.edtr | false
+| envelope | Filter based on bounding box parameter bbox using the format filter=envelope&bbox=<xmin>, <ymin>, <xmax>,<ymax> | false |
+| date     | Filter based on a date range defined by parameters start_date and end_date. The end_date is optional and will default to the current time if omitted.
 
-Filter based on editor id using the format filter=editor&id=myeditor.edtr
-
-envelope
-
-Filter based on bounding box parameter bbox using the format filter=envelope&bbox=<xmin>, <ymin>, <xmax>,<ymax>
-
-date
-
-Filter based on a date range defined by parameters start_date and end_date. The end_date is optional and will default to the current time if omitted. Example:
-
-```
-filter=date&start_date=20121101_12:00:00&end_date=20121105_12:00:00
+Example: 
+filter=date&start_date=20121101_12:00:00&end_date=20121105_12:00:00 | false |
 ```
 
 format

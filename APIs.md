@@ -21,7 +21,7 @@
 ## PCAPI
 
 ### 1.3
-https://github.com/edina/pcapi/blob/master/docs/PC_reference.odt
+https://github.com/edina/pcapi/blob/master/docs/PCAPI_reference.odt
 
 ### 1.4
 TODO

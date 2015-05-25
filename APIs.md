@@ -25,7 +25,6 @@ https://github.com/edina/pcapi/blob/master/docs/PCAPI_reference.odt?raw=true
 
 ### 1.4
 [PCAPI 1.4](pcapi-1.4)
-[PCAPI 1.4](/pcapi-1.4)
 
 ## Record Format
 

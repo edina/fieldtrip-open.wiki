@@ -203,8 +203,7 @@ A simple GET request returns all record files as a JSON array:
 curl localhost:8080/pcapi/records/dropbox/userid
 ```
 
-The optional filter argument will filter the returned list of
-records based on the following values:
+The optional filter argument will filter the returned list of records based on the following values:
 
 Where:
 
@@ -232,7 +231,7 @@ Return geodata in a specific format, either GeoJSON, KML or CSV.
 filter=format&frmt=geojson
 ```
 
-Additionaly, the special parameter frmt=database will export all data to a preconfigured PostGIS database according to the values of ./etc/config.ini.
+Additional, the special parameter frmt=database will export all data to a preconfigured PostGIS database according to the values of ./etc/config.ini.
 
 mimetype
 
@@ -284,6 +283,7 @@ Example Output:
 
     "error": 0
 }
+```
 
 
 ### Get one record/editor

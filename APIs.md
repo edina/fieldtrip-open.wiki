@@ -20,7 +20,7 @@
 
 ## PCAPI
 
-* 1.4 [PCAPI 1.4](pcapi-1.4)
+* [1.4](pcapi-1.4)
 * [1.3](https://github.com/edina/pcapi/blob/master/docs/PCAPI_reference.odt?raw=true)
 
 ## Record Format

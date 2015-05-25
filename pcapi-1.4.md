@@ -560,6 +560,7 @@ The cursor string should be stored and reused every time a sync is required. E.g
 
 ```
 curl https://localhost:8080/1.3/pcapi/sync/dropbox/tchzufdt438y76q/Au92d4xq943JlFRE9apZ_IN4VNL15fbjTY8UrtoZgSvAeJxjZcjYzcA4Y
+```
 
 Which will return something like:
 

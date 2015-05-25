@@ -486,22 +486,16 @@ https://localhost:8080/1.3/pcapi/sync/PROVIDER/USERID
 or
 
 ```
-https://localhost:8080/1.3/pcapi/sync/PROVIDER/USERID/CURSOR
+https://localhost:8080/1.3/pcapi/sync/provider/userid/cursor
 ```
 
-Where:
+### arguments
 
-USERID
-
-The USERID returned from a valid authentication.
-
-PROVIDER
-
-The storage provier (e.g. Dropbox) which must return synchronize in its capabilities.
-
-CURSOR (optional)
-
-A string of characters that represent the state of the filesystem at some point in time. By omitting this argument a new cursor string is created
+| name     | details                     | mandatory|
+|----------|-----------------------------|----------|
+| userid   | The USERID returned from a valid authentication. | true |
+| provider | The storage provier (e.g. Dropbox) which must return synchronize in its capabilities.| true |
+| cursor   | A string of characters that represent the state of the filesystem at some point in time. By omitting this argument a new cursor string is created | false |
 
 Returns:
 

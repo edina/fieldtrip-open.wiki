@@ -69,22 +69,15 @@ Will return something similar to:
 The URL pattern used for filesystem access is as follows:
 
 ```
-fieldtripgb.edina.a.cuk/1.3/fs/<PROVIDER>/<USERID>/<PATH>
+fieldtripgb.edina.a.cuk/1.3/fs/<provider>/<userid>/<path>
 ```
 
-Where:
+### parameters
 
-PROVIDER
-
-The storage provider to use
-
-USERID
-
-A token that allows the user to authenticate. This is provider dependent and is generated from the provider’s equivalent tokens (e.g. oAuth access tokens). See authentication.
-
-PATH
-
-The relative filesystem path pointing to a file or folder which will be appended to the user’s sandbox.
+| name     | details                     | mandatory|
+| provider | The storage provider to use | true     |
+| userid   | A token that allows the user to authenticate. This is provider dependent and is generated from the provider’s equivalent tokens (e.g. oAuth access tokens). See authentication. | true |
+| path     | The relative filesystem path pointing to a file or folder which will be appended to the user’s sandbox. | true |
 
 Create a file with HTTP PUT (overwrite) or POST (create)
 

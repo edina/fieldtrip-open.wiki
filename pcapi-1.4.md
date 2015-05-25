@@ -389,6 +389,7 @@ For cordova compatibility, the file contents may be sent using as multipart/form
 
 ```
 curl --form file=@somerecord.json localhost:8080/1.3/pcapi/record/dropbox/userid/myrecord/myrecord.json
+```
 
 Example Output:
 
@@ -412,10 +413,12 @@ The optional parameter autoexport=true will also export the record to the databa
 
 Example Output:
 
+```
 {
     "msg": "File uploaded", "path":
     "/records/myrecord/myrecord.json", "error": 0
 }
+```
 
 
 ### Upload editor form
@@ -551,6 +554,7 @@ This will return a JSON object similar to:
     "cursor": "Au92d4xq943JlFRE9apZ_IN4VNL15fbjTY8UrtoZgSvAeJxjZcjYzcA4Y",
     "error": 0
 }
+```
 
 The cursor string should be stored and reused every time a sync is required. E.g. If 2 image files were added (or modified) and another one was deleted the following API call will provide that information:
 
@@ -632,6 +636,7 @@ Will return a JSON object similar to:
     "url": "https://www.dropbox.com/1/oauth/authorize?oauth_token=tchzufdt438y76q",
     "state": 0, "userid": "tchzufdt438y76q"
 }
+```
 
 Now a browser needs to open up (embedded or standalone) pointing to the above url. This url is provider-specific (e.g. dropbox) and will let the user grant temporary access to the fieldtrip app. We assume that the app has some way of knowing when the user has finished logging in with the browser. Once this is done, the app should notify the PC middleware with the following call:
 
@@ -646,6 +651,7 @@ which should return:
     "url": "https://www.dropbox.com/1/oauth/authorize?oauth_token=tchzufdt438y76q",
     "state": 1, "userid": "tchzufdt438y76q"
 }
+```
 
 NOTE:
 
@@ -667,8 +673,9 @@ This will return a JSON object similar to:
     "url": "https://www.dropbox.com/1/oauth/authorize?oauth_token=tchzufdt438y76q&callback=http://localhost:8080/pcapi/callback",
     "state": 0, "userid": "tchzufdt438y76q"
 }
+```
 
-Now the app needs to open up a browser (embedded or standalone) pointing to the above url. We assume that the app cannot know when the user has finished logging in with the browser. It has to start polling the middleware at regular intervals (e.g. 1 sec.) to check that the user has finished logging in. This happens when the return value for state is 1 instead of 0.
+Now the app needs to open up a browser (embedded or standalone) pointing to the above url. We assume that the app cannot know when the user has finished logging in with the browser. It has to start polling the middle-ware at regular intervals (e.g. 1 sec.) to check that the user has finished logging in. This happens when the return value for state is 1 instead of 0.
 
 ```
 curl https://localhost:8080/1.3/pcapi/auth/dropbox/tchzufdt438y76q?async=true

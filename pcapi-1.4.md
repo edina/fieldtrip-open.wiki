@@ -1,24 +1,26 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Introduction](#introduction)
 - [API Calls](#api-calls)
   - [Storage Providers](#storage-providers)
+  - [Filesystem](#filesystem)
+    - [List files in folder](#list-files-in-folder)
+    - [Get (and optionally transform) an individual media asset from a specified folder](#get-and-optionally-transform-an-individual-media-asset-from-a-specified-folder)
+  - [EDITOR/RECORD access](#editorrecord-access)
+    - [Get editors in Folder](#get-editors-in-folder)
+    - [Get all records](#get-all-records)
     - [Get one record/editor](#get-one-recordeditor)
+      - [editor](#editor)
+      - [record:](#record)
     - [Get K/V pair for records](#get-kv-pair-for-records)
     - [Create a record with POST](#create-a-record-with-post)
-    - [Update (overwrite) a record with PUT](#update-overwrite-a-record-with-put)
-    - [Upload editor form](#upload-editor-form)
-    - [Update record](#update-record)
-    - [Geotag record](#geotag-record)
-    - [Delete record](#delete-record)
-    - [PostGIS and Geoserver W*S](#postgis-and-geoserver-ws)
-  - [Synchronize records](#synchronize-records)
-    - [Synchronization example:](#synchronization-example)
-  - [Authentication](#authentication)
-    - [Login:](#login)
-    - [Example without polling (synchronous)](#example-without-polling-synchronous)
-    - [Example with polling (asynchronous)](#example-with-polling-asynchronous)
+  - [Assets](#assets)
+    - [Get all assets](#get-all-assets)
+    - [Get all images](#get-all-images)
+    - [Get all audio](#get-all-audio)
+    - [Get all tracks](#get-all-tracks)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -290,7 +292,7 @@ Example Output:
 
 This is an example of having a GET request in order to get back a single record or editor:
 
-a. for editor
+#### editor
 
 ```
 curl localhost:8080/1.3/pcapi/editors/dropbox/userid/editor.edtr
@@ -329,7 +331,7 @@ Example output:
 </form>
 ```
 
-b. for record:
+#### record:
 
 ```
 curl localhost:8080/1.3/pcapi/records/dropbox/userid/record/record.json
@@ -376,13 +378,13 @@ A POST request can point to either a file or a folder. The depth of the path tre
 
 example:
 
-Assuming the PATH is /myrecord (depth is 1):
+Assuming the PATH is ```/myrecord``` (depth is 1):
 
-If /myrecord does not exist then the file is saved at /myrecord/record.json
+If ```/myrecord``` does not exist then the file is saved at ```/myrecord/record.json```
 
-If it does exist then the file is saved at /myrecord (2)/record.json (or keeps trying new folder names until a free name is found)
+If it does exist then the file is saved at ```/myrecord (2)/record.json``` (or keeps trying new folder names until a free name is found)
 
-If the PATH is /myrecord/somefile (depth is 2) then POST will create that file or a similarly named file if it already exists.
+If the PATH is ```/myrecord/somefile``` (depth is 2) then POST will create that file or a similarly named file if it already exists.
 
 For cordova compatibility, the file contents may be sent using as multipart/form-data inside a field named file like in the following example:
 
@@ -396,6 +398,7 @@ Example Output:
     "msg": "File uploaded",
      "path": "/records/myrecord/myrecord(2).json", "error": 0
 }
+```
 
 
 ### Update (overwrite) a record with PUT

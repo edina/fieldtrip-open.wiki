@@ -5,6 +5,7 @@
 - [API Calls](#api-calls)
   - [Storage Providers](#storage-providers)
   - [Filesystem](#filesystem)
+    - [parameters](#parameters)
     - [List files in folder](#list-files-in-folder)
     - [Get (and optionally transform) an individual media asset from a specified folder](#get-and-optionally-transform-an-individual-media-asset-from-a-specified-folder)
   - [EDITOR/RECORD access](#editorrecord-access)
@@ -15,6 +16,20 @@
       - [record:](#record)
     - [Get K/V pair for records](#get-kv-pair-for-records)
     - [Create a record with POST](#create-a-record-with-post)
+    - [Update (overwrite) a record with PUT](#update-overwrite-a-record-with-put)
+    - [Upload editor form](#upload-editor-form)
+    - [Update record](#update-record)
+    - [Geotag record](#geotag-record)
+    - [Delete record](#delete-record)
+    - [PostGIS and Geoserver W*S](#postgis-and-geoserver-ws)
+  - [Synchronize records](#synchronize-records)
+    - [arguments](#arguments)
+    - [Synchronization example:](#synchronization-example)
+  - [Authentication](#authentication)
+    - [Login:](#login)
+      - [arguments](#arguments-1)
+    - [Example without polling (synchronous)](#example-without-polling-synchronous)
+    - [Example with polling (asynchronous)](#example-with-polling-asynchronous)
   - [Assets](#assets)
     - [Get all assets](#get-all-assets)
     - [Get all images](#get-all-images)
@@ -556,30 +571,24 @@ Specifically:
 Initiate a connection to the specified provider using a GET request in the format
 
 ```
-https://localhost:8080/1.3/pcapi/auth/PROVIDER
+https://localhost:8080/1.3/pcapi/auth/<provider>
 ```
 
 or
 
 ```
-https://localhost:8080/1.3/pcapi/auth/PROVIDER/USERID
+https://localhost:8080/1.3/pcapi/auth/<provider>/<userid>
 ```
 
 Both forms take the optional GET parameter async=true|false to specify whether polling is desired.
 
-Where:
+#### arguments
 
-USERID (optional)
-
-This is the userid taken from a previous login. It can be passed here to resume that connection without having to relogin to the provider.
-
-async (optional)
-
-specify whether polling is desired. Polling is used when the app has no way of knowing when the user has finished logging in to the provider.
-
-callback (optional)
-
-a URL to redirect the user after login is complete. This parameter should only be used by browser-based clients like the authoring tool because it requires listening on a public internet IP.
+| name     | details                     | mandatory|
+|----------|-----------------------------|----------|
+| userid   | This is the userid taken from a previous login. It can be passed here to resume that connection without having to relogin to the provider. | false |
+| async | specify whether polling is desired. Polling is used when the app has no way of knowing when the user has finished logging in to the provider. | false |
+| callback | a URL to redirect the user after login is complete. This parameter should only be used by browser-based clients like the authoring tool because it requires listening on a public internet IP. | false |
 
 Returns:
 

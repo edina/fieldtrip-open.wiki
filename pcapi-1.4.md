@@ -202,10 +202,10 @@ The optional ```filter``` argument will filter the returned list of records base
 
 Where:
 
-* editor: Filter based on editor id using the format filter=editor&id=myeditor.edtr
-* envelope: Filter based on bounding box parameter bbox using the format filter=envelope&bbox=<xmin>, <ymin>, <xmax>,<ymax>
-* date: Filter based on a date range defined by parameters start_date and end_date. The end_date is optional and will default to the current time if omitted. Example: filter=date&start_date=20121101_12:00:00&end_date=20121105_12:00:00
-format: Return geodata in a specific format, either GeoJSON, KML or CSV. filter=format&frmt=geojson. Additional, the special parameter frmt=database will export all data to a preconfigured PostGIS database according to the values of ./etc/config.ini.
+* editor: Filter based on editor id using the format ```filter=editor&id=myeditor.edtr```
+* envelope: Filter based on bounding box parameter bbox using the format ```filter=envelope&bbox=<xmin>, <ymin>, <xmax>,<ymax>```
+* date: Filter based on a date range defined by parameters start_date and end_date. The end_date is optional and will default to the current time if omitted. Example: ```filter=date&start_date=20121101_12:00:00&end_date=20121105_12:00:00```
+format: Return geodata in a specific format, either GeoJSON, KML or CSV. ```filter=format&frmt=geojson```. Additional, the special parameter frmt=database will export all data to a preconfigured PostGIS database according to the values of ./etc/config.ini.
 * mimetype: Filter on mime type of media format
 
 NOTE:

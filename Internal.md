@@ -142,8 +142,8 @@ Finally go to [VagrantCloud](https://vagrantcloud.com/) make a new release and a
 ## FTGB
 | Version | FT Open  | Project | pcapi | android       | ios |
 |---------|----------|---------|-------|---------------|-----|
-| 1.5     | ftgb-1.5 | master  | 1.3   |               |     |
-| 1.4     | ftgb-1.4 | 1.4.7   | 1.3   | 1.4.7 (10407) | ?   |
+| 1.5     | ftgb-1.5 | master  | 1.3.9 |               |     |
+| 1.4     | ftgb-1.4 | 1.4.7   | 1.3.? | 1.4.7 (10407) | ?   |
 | 1.3     | n/a      | n/a     | 1.3   | 1.3.2 (132)   | ?   |
 | 1.2     | n/a      | n/a     | 1.2   | 1.2.7 (22)    | ?   |
 

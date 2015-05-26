@@ -150,7 +150,7 @@ Finally go to [VagrantCloud](https://vagrantcloud.com/) make a new release and a
 ## FTOSM
 | Version | FT Open | Project | pcapi | android | ios |
 |---------|---------|---------|-------|---------|-----|
-| 1.0     | master | master  | 1.3  | | |
+| 1.0     | master  | master  | 1.4.? | | |
 
 ## Cobweb
 | Version | FT Open | Project | pcapi | android | ios |

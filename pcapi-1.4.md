@@ -79,7 +79,7 @@ Will return something similar to:
 }
 ```
 
-Status Codes
+###Status Codes
 
 | code     | description                    | comments|
 |----------|-----------------------------|----------|
@@ -127,12 +127,6 @@ Sample response:
     "path": "/mydir/file(2).txt"
 }
 ```
-
-Status Codes (POST)
-
-| code          | description                           | comments|
-|---------------|---------------------------------------|----------|
-| 201 (Created) |  A new record was successfully created|          |
 
 
 

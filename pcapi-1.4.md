@@ -79,12 +79,18 @@ Will return something similar to:
 }
 ```
 
+Status Codes
+
+| code     | description                    | comments|
+|----------|-----------------------------|----------|
+| 200 (OK) | A (possibly empty) list of known providers was returned |      |
+
 ## Filesystem
 
 The URL pattern used for filesystem access is as follows:
 
 ```
-fieldtripgb.edina.a.cuk/1.3/fs/<provider>/<userid>/<path>
+fieldtripgb.edina.ac.uk/1.3/fs/<provider>/<userid>/<path>
 ```
 
 ### parameters

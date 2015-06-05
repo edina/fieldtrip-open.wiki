@@ -66,7 +66,7 @@ NOTE: A Secure transport protocol (SSLv3/TLS) is recommended for all communicati
 A simple GET request that returns a list of all supported storage providers together with their capabilities as json:
 
 ```
-curl localhost:8080/1.3/pcapi/auth/providers
+curl localhost:8080/1.4/pcapi/auth/providers
 ```
 
 Will return something similar to:
@@ -127,6 +127,14 @@ Sample response:
     "path": "/mydir/file(2).txt"
 }
 ```
+
+Status Codes (POST)
+
+| code          | description                           | comments|
+|---------------|---------------------------------------|----------|
+| 201 (Created) |  A new record was successfully created|          |
+
+
 
 Delete a file with HTTP DELETE
 

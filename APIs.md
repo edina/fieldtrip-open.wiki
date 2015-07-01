@@ -76,7 +76,7 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 ### Field
 | Name | Type | Mandatory | Notes |
 | :---- |:------|:-----|:----|
-| id | string | true |  |
+| id | string | true | Unique identifier of field in the form of fieldcontain-**TYPE**-**NUM** |
 | val | string | true | If field has no value this should be set to null. |
 | label | string | true |  |
 
@@ -84,10 +84,14 @@ This is the FT Open format used by COBWEB and FTGB >=1.5.  For the record format
 ```
 {
     "id": "fieldcontain-textarea-1",
-    "val": "blah",
+    "val": "Talk is cheap",
     "label": "Description"
 }
 ```
+
+The **label** and **val** are the label and value of each field as they will be presented to (and answered by) the user of the FTopen app. In the above example the user was prompted with a label "Description" and the user's response was "Talk is cheap".
+
+The **id** uniquely identifies the field element by concatenating its data type with a serial number. It currently follows the pattern fieldcontain-**TYPE**-**NUM**. The type of the field will also specify the type of **val** e.g. if the type is *multiimage* its value will be array instead of a string.
 
 ### Full Example
 ```

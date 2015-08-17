@@ -110,7 +110,8 @@ assets/
 
 mapcache/
 
-features/
+features/ /* global upload */
+
 ```
 
 ## Notes

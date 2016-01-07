@@ -14,3 +14,4 @@
 
 [pcapi 1.4](https://github.com/edina/fieldtrip-open/wiki/pcapi-1.4)
 
+[Internationalization](https://github.com/edina/fieldtrip-open/wiki/i18n)

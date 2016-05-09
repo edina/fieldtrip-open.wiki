@@ -37,7 +37,47 @@ git push -u origin master
 ```
 
 * Add my own theme
-The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to go and [customize](https://themeroller.jquerymobile.com/) jquery mobile. Here's an example of a [theme](https://themeroller.jquerymobile.com:443/?ver=1.4.5&style_id=20160509-9) I just built, which I need to download and put it inside my project.
+The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to go and [customize](https://themeroller.jquerymobile.com/) jquery mobile. Here's an example of a [theme](https://themeroller.jquerymobile.com:443/?ver=1.4.5&style_id=20160509-9) I just built, which I need to download and put it inside my project. The file structure now is:
+
+```
+.
+├── platforms
+│   └── android
+│       └── res
+├── src
+└── theme
+    └── css
+        ├── fieldtrip-panos-example.min.css
+        └── images
+            └── ajax-loader.gif
+
+```
+
+* Next step is to add the icons that will be used as the icons that will be used from Android on the app list. I've added the [opal](https://github.com/edina/fieldtrip-opal/tree/master/platforms/android/res) example ones and here's our new file structure:
+
+```
+.
+├── platforms
+│   └── android
+│       └── res
+│           ├── drawable
+│           │   └── icon.png
+│           ├── drawable-hdpi
+│           │   └── icon.png
+│           ├── drawable-ldpi
+│           │   └── icon.png
+│           ├── drawable-mdpi
+│           │   └── icon.png
+│           └── drawable-xhdpi
+│               └── icon.png
+├── src
+└── theme
+    └── css
+        ├── fieldtrip-panos-example.min.css
+        └── images
+            └── ajax-loader.gif
+
+```
 
 * First of all you need to clone fieldtrip-open project on your local machine:
 

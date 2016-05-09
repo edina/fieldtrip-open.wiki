@@ -9,6 +9,10 @@ List of tutorials:
 
 ### Fire up a basic FOpen app
 
+The Fieldtrip Open framework is being defined by the diagram below:
+
+[[https://docs.google.com/drawings/d/1j4RQ4oAaNQhRn2nGWfwGXIsO4itcaAAKgTyXWP9MsiA/edit?usp=sharing]]
+
 * First of all you need to clone fieldtrip-open project on your local machine:
 
 ```

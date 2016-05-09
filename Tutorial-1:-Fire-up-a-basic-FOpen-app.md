@@ -134,4 +134,4 @@ git clone git@github.com:edina/fieldtrip-open.git
 cd fieldtrip-open
 ```
 
-* You need to add a configuration file that will define different variables such as pcapi url, name of the app etc. There's an example inside the etc folder of Fieldtrip Open.
+* You need to add a configuration file that will define different variables such as pcapi url, name of the app etc. There's an [example](https://github.com/edina/fieldtrip-open/blob/master/etc/config.example) inside the etc folder of Fieldtrip Open.

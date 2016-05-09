@@ -37,7 +37,8 @@ git push -u origin master
 ```
 
 * Add my own theme
-The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to go and [customize](https://themeroller.jquerymobile.com/) jquery mobile 
+The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to go and [customize](https://themeroller.jquerymobile.com/) jquery mobile. Here's an example of a [theme](https://themeroller.jquerymobile.com:443/?ver=1.4.5&style_id=20160509-9) I just built, which I need to download and put it inside my project.
+
 * First of all you need to clone fieldtrip-open project on your local machine:
 
 ```

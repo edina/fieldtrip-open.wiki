@@ -135,3 +135,42 @@ cd fieldtrip-open
 ```
 
 * You need to add a configuration file that will define different variables such as pcapi url, name of the app etc. There's an [example](https://github.com/edina/fieldtrip-open/blob/master/etc/config.example) inside the etc folder of Fieldtrip Open.
+
+* Next step is to create our first apk. There's a list of commands that will help us accomplish this.
+
+```
+fab -l
+```
+
+is giving back:
+
+```
+Available commands:
+
+    _copy_apk_to_servers     Copy APK file to servers
+    _stats_run_command
+    build                    Build the app for a specific platform
+    build_android
+    build_ios                Build the ios app
+    check_plugins            Check if newer versions of cordova plugin are available.
+    clean                    Tidy up app. This should be run before switching projects.
+    clean_runtime            Remove the runtime directory
+    deploy_android           Deploy to android device connected to machine
+    deploy_ios               Deploy to an iOS device connected to machine
+    generate_config_js       generate config.js
+    generate_docs            Auto generate javascript markdown documentation
+    generate_html            Generate html from templates
+    generate_html_ios
+    install_cordova_plugin   Install cordova plugin from a local directory.
+    install_plugins          Set up project plugins
+    install_project          Install Cordova runtime
+    install_project_android  Install the android project in the cordova runtime
+    install_project_ios
+    merge_locales            Merge the translations from the core, plugins and project in that order
+    release_android          Release android version of fieldtrip app
+    release_ios              Release ios version of fieldtrip app
+    stats_export             Print authoring tool export stats.
+    stats_uploaded_records   Based in the access logs reports the records posted per month
+    stats_usage              Print out android app start stats by version.
+    update_app               Update the platform with latest configuration (android by default)
+```

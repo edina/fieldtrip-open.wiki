@@ -11,7 +11,9 @@ List of tutorials:
 
 The Fieldtrip Open framework is being defined by the diagram below:
 
-[[https://docs.google.com/drawings/d/1j4RQ4oAaNQhRn2nGWfwGXIsO4itcaAAKgTyXWP9MsiA/edit?usp=sharing]]
+
+
+[[https://drive.google.com/open?id=0B2jZSrB4yauiWXhmMnZpR2lYaUk]]
 
 * First of all you need to clone fieldtrip-open project on your local machine:
 
@@ -131,5 +133,4 @@ offline-maps = {"osm": "http://a.tile.openstreetmap.org", "cyclemap": "http://a.
 sync = {"envsys": "${common:url}", "cobweb": "<new url>"}
 
 ```
-
 

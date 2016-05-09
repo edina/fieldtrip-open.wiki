@@ -11,10 +11,30 @@ List of tutorials:
 
 The Fieldtrip Open framework is being defined by the diagram below:
 
+[[https://docs.google.com/drawings/d/1j4RQ4oAaNQhRn2nGWfwGXIsO4itcaAAKgTyXWP9MsiA/edit?usp=sharing]]
 
+As you can see from the image the project is the one that defines the theme and the plugins that will be included on the final apk. Let's go and create our own project.
 
-[[https://drive.google.com/open?id=0B2jZSrB4yauiWXhmMnZpR2lYaUk]]
+* Create my own project:
 
+```
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin git@github.com:panterz/fieldtrip-panos-example.git
+git push -u origin master
+```
+
+* Add the fieldtrip project structure
+
+```
+.
+├── platforms
+│   └── android
+│       └── res
+├── src
+└── theme
+```
 * First of all you need to clone fieldtrip-open project on your local machine:
 
 ```
@@ -133,4 +153,3 @@ offline-maps = {"osm": "http://a.tile.openstreetmap.org", "cyclemap": "http://a.
 sync = {"envsys": "${common:url}", "cobweb": "<new url>"}
 
 ```
-

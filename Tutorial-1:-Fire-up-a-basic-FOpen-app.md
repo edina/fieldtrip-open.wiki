@@ -79,11 +79,11 @@ The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to 
     "plugins":{
         "cordova": [
             "https://github.com/apache/cordova-plugin-camera.git#2.2.0",
-            "https://github.com/apache/cordova-plugin-console.git@1.0.3",
-            "https://github.com/apache/cordova-plugin-device.git@1.1.2",
-            "https://github.com/apache/cordova-plugin-file.git@1.1.0",
-            "https://github.com/apache/cordova-plugin-media-capture.git@1.3.0",
-            "https://github.com/apache/cordova-plugin-media.git@2.3.0"
+            "https://github.com/apache/cordova-plugin-console.git#1.0.3",
+            "https://github.com/apache/cordova-plugin-device.git#1.1.2",
+            "https://github.com/apache/cordova-plugin-file.git#1.1.0",
+            "https://github.com/apache/cordova-plugin-media-capture.git#1.3.0",
+            "https://github.com/apache/cordova-plugin-media.git#2.3.0"
         ],
         "fieldtrip": {
         }

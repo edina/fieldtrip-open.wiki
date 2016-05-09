@@ -2,7 +2,7 @@ This is a list of tutorials for developers that they'd like to contribute on/dev
 
 List of tutorials:
 
-* Fire up a basic FOpen app
+* Fire up a basic Fieldtrip Open app
 
 
 ## Tutorials
@@ -79,121 +79,71 @@ The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to 
 
 ```
 
-* First of all you need to clone fieldtrip-open project on your local machine:
+* Next step is to add which branch of Fieldtrip-Open will be used, which cordova plugins need to be included. The file will be saved inside the theme folder as project.json:
+
+```
+{
+    "versions":{
+        "core": "cobweb",
+        "project": "0.0.1"
+    },
+    "plugins":{
+        "cordova": [
+            "https://github.com/apache/cordova-plugin-camera.git#2.2.0",
+            "https://github.com/apache/cordova-plugin-console.git@1.0.3",
+            "https://github.com/apache/cordova-plugin-device.git@1.1.2",
+            "https://github.com/apache/cordova-plugin-file.git@1.1.0",
+            "https://github.com/apache/cordova-plugin-media-capture.git@1.3.0",
+            "https://github.com/apache/cordova-plugin-media.git@2.3.0"
+        ],
+        "fieldtrip": {
+        }
+    }
+}
+```
+
+* Finally we need to overwrite the header of the app from "Fieldtrip Open" to "Panos". We need to create a header.json inside the src/templates folder:
+```
+{
+    "title": "PANOS"
+}
+```
+
+Here's our final directory structure:
+
+```
+.
+├── platforms
+│   └── android
+│       └── res
+│           ├── drawable
+│           │   └── icon.png
+│           ├── drawable-hdpi
+│           │   └── icon.png
+│           ├── drawable-ldpi
+│           │   └── icon.png
+│           ├── drawable-mdpi
+│           │   └── icon.png
+│           └── drawable-xhdpi
+│               └── icon.png
+├── src
+│   └── templates
+│       └── header.json
+└── theme
+    ├── css
+    │   ├── fieldtrip-panos-example.min.css
+    │   └── images
+    │       └── ajax-loader.gif
+    └── project.json
+
+```
+
+* Next step is to clone fieldtrip-open project on your local machine:
 
 ```
 git clone git@github.com:edina/fieldtrip-open.git
 cd fieldtrip-open
 ```
 
-* You need to add a configuration file that will define different variables such as pcapi url, name of the app etc
+* You need to add a configuration file that will define different variables such as pcapi url, name of the app etc. There's an example inside the etc folder of Fieldtrip Open.
 
-```
-[common]
-
-url=<pcapi-url>
-[install]
-
-; name of the project
-name=COBWEB
-
-; the source of this file
-location=<user>@<server>:~/config/cobweb.ini
-location_port=22
-
-; git repository of project
-project=git@github.com:edina/fieldtrip-cobweb.git
-
-; the install directory
-runtime_dir=cobweb
-
-;details for config.xml
-author_email=edina@ed.ac.uk
-access_urls=http://a.tile.openstreetmap.org,http://b.tile.openstreetmap.org,http://c.tile.openstreetmap.org,http://a.tile.opencyclemap.org,http://b.tile.opencyclemap.org,http://c.tile.opencyclemap.org
-url=<url>
-
-[release]
-
-; the public release root URL
-url=<url where apps are published>
-
-; accounts and machine names hosting the release
-hosts=<user>@<server>
-port=22
-
-; keystore for signing offical releases
-keystore_location=user@<server>:~/config                
-keystore_name=opal
-
-; the filesystem directory holding releases
-dir=/home/cobweb/dist/mobile_app
-
-; email notification details
-smtp=smtp.staffmail.ed.ac.uk
-sender=cobwebpartners@mlist.is.ed.ac.uk
-
-; notified of beta release
-email_beta=cobwebpartners@mlist.is.ed.ac.uk
-
-; notified of official release
-email_official=p.terzis@ed.ac.uk
-
-[pcapi]
-version=1.3
-url=${common:url}
-providers=local,
-anonymous_user=2338e388-f34e-25d9-945c-54cffd9c46c2
-
-
-; the values in the app section becomes config.js in the application
-; underscores must not be used in variables names in this section
-[app]
-
-; use end user license dialog?
-enduserlicence=true
-
-; map_baselayer - current supported osm or ftgb
-mapBaseLayer=osm
-mapUrl=http://a.tile.openstreetmap.org
-pcapiversion=${pcapi:version}
-pcapiurl=${pcapi:url}
-pcapiproviders=${pcapi:providers}
-pcapianonymous=${pcapi:anonymous_user}
-
-; the java package of the abndroid application
-package=uk.ac.edina.cobweb
-
-; priviliged users
-priviligedUsers=<phone uuids>
-
-; URL of the project home page
-weburl=${common:url}
-
-; testing user account
-testclouduser=<email>
-testcloudpass=un5afe
-
-; some gps tracking options
-gotomapaftergpssave=true
-
-; export data automatically
-ogcsync=true
-
-;path for private users' editors
-formsPath=surveys
-
-;default locations
-defaultLocations = {"en-GB": {"lon": -2.421976, "lat": 53.825564}, "el-GR": {"lon": 22.480302, "lat": 40.106240}, "de-DE": {"lon": 8.
-359222, "lat": 53.823354}}
-
-;basemap cache limit
-cacheLimit = 4194304000
-
-; details for mapserver urls
-[settings]
-offline-maps = {"osm": "http://a.tile.openstreetmap.org", "cyclemap": "http://a.tile.opencyclemap.org/cycle"}
-
-; details for pcapi urls
-sync = {"envsys": "${common:url}", "cobweb": "<new url>"}
-
-```

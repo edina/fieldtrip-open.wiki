@@ -136,6 +136,32 @@ cd fieldtrip-open
 
 * You need to add a configuration file that will define different variables such as pcapi url, name of the app etc. There's an [example](https://github.com/edina/fieldtrip-open/blob/master/etc/config.example) inside the etc folder of Fieldtrip Open.
 
+```
+cp etc/config.example panos.ini
+```
+
+Then we need to edit panos.ini and replace some fields such as:
+
+```
+name=PANOS
+location=panos.ini
+
+; git repository of project
+project=ssh://git@github.com/panterz/fieldtrip-panos-example.git
+
+; the install directory
+runtime_dir=panos
+
+location=panos.ini
+
+; git repository of project
+project=ssh://git@github.com/panterz/fieldtrip-panos-example.git
+
+; the install directory
+runtime_dir=panos
+
+```
+
 * Next step is to create our first apk. There's a list of commands that will help us accomplish this.
 
 ```
@@ -173,4 +199,10 @@ Available commands:
     stats_uploaded_records   Based in the access logs reports the records posted per month
     stats_usage              Print out android app start stats by version.
     update_app               Update the platform with latest configuration (android by default)
+```
+
+* The command for installing the cordova plugins and generating the new html files is:
+
+```
+fab install_project
 ```

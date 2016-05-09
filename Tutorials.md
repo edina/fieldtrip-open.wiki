@@ -25,7 +25,7 @@ git remote add origin git@github.com:panterz/fieldtrip-panos-example.git
 git push -u origin master
 ```
 
-* Add the fieldtrip project structure
+* Create the fieldtrip project structure
 
 ```
 .
@@ -35,6 +35,9 @@ git push -u origin master
 ├── src
 └── theme
 ```
+
+* Add my own theme
+The Fieldtrip Open is based on jquery mobile. The way to add my own theme is to go and customize jquery mobile 
 * First of all you need to clone fieldtrip-open project on your local machine:
 
 ```

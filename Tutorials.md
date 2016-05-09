@@ -2,12 +2,9 @@ This is a list of tutorials for developers that they'd like to contribute on/dev
 
 List of tutorials:
 
-* Fire up a basic Fieldtrip Open app
+1. [Fire up a basic Fieldtrip Open app](https://github.com/edina/fieldtrip-open/wiki/Tutorial-1:-Fire-up-a-basic-FOpen-app)
 
 
-## Tutorials
-
-### Fire up a basic FOpen app
 
 
 

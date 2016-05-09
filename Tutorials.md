@@ -18,7 +18,7 @@ cd fieldtrip-open
 
 * You need to add a configuration file that will define different variables such as pcapi url, name of the app etc
 
-`
+```
 [common]
 
 url=<pcapi-url>
@@ -126,6 +126,6 @@ offline-maps = {"osm": "http://a.tile.openstreetmap.org", "cyclemap": "http://a.
 ; details for pcapi urls
 sync = {"envsys": "${common:url}", "cobweb": "<new url>"}
 
-`
+```
 
 

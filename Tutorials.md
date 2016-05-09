@@ -32,10 +32,10 @@ location=<user>@<server>:~/config/cobweb.ini
 location_port=22
 
 ; git repository of project
-project=git@github.com:edina/fieldtrip-opal.git
+project=git@github.com:edina/fieldtrip-cobweb.git
 
 ; the install directory
-runtime_dir=opal
+runtime_dir=cobweb
 
 ;details for config.xml
 author_email=edina@ed.ac.uk

@@ -14,6 +14,6 @@
 
 [pcapi 1.4](https://github.com/edina/fieldtrip-open/wiki/pcapi-1.4)
 
-[Tutorials](https://github.com/edina/fieldtrip-open/wiki/Tutorials
+[Tutorials](https://github.com/edina/fieldtrip-open/wiki/Tutorials)
 
 [Internationalization](https://github.com/edina/fieldtrip-open/wiki/i18n)

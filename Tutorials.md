@@ -6,7 +6,7 @@ List of tutorials:
 2. A way of overwriting/extending templates
 3. Start adding plugins on your application
 4. Oops, my plugins are outdated, how can I update them?
-5. I need to release my apk
+5. [I need to release my apk](https://github.com/edina/fieldtrip-open/wiki/Deploy#user-content-release)
 
 
 

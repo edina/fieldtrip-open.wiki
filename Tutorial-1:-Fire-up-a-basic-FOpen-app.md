@@ -207,3 +207,9 @@ Available commands:
 ```
 fab install_project
 ```
+
+* Finally let's deploy the app to a device:
+
+```
+fab deploy_android
+```

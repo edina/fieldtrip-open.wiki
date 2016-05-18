@@ -76,7 +76,7 @@ The json file theme/project.json will define a list of plugins the project wishe
 * sync: will use the master branch of the plugin found at the defined git repository.
 * gps-tracking: will use the mybranch branch of the defined git repository.
 
-For details on fieldtrip plugin development see [plugin development documentation](PLUGINS.md).
+For details on fieldtrip plugin development see [plugin development documentation](#plugins-1).
 
 ## Templates
 

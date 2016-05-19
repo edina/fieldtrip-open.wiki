@@ -31,14 +31,14 @@ To set up the development environment on GNU Linux or MAC, see [dependency notes
 
 ## Dependencies
 
-### Python and NodeJS
-
 Use your favorite package manager to install:
 
 - [Python 2.7](https://www.python.org/download/releases/2.7)
 - [Pip](https://pypi.python.org/pypi/pip)
 - [Apache Ant](http://ant.apache.org/) (for android only)
 - [wget](https://www.gnu.org/software/wget/)
+- [nodejs](https://github.com/nodejs/node/wiki)
+- [npm](https://www.npmjs.com/)
 
 ### GNU Linux
 
@@ -52,7 +52,7 @@ sudo apt-get install ant python-setuptools python2.7-dev nodejs wget
 #### Macports
 
 ```
-sudo port install apache-ant python27 py27-pip nodejs wget
+sudo port install apache-ant python27 py27-pip nodejs npm-devel wget
 ```
 
 #### Brew
@@ -60,10 +60,6 @@ Add OSX and iOS sections to the dependencies doc
 ```
 brew install ant python node wget
 ```
-
-### Nodejs (preferably installed locally)
-
-[nodejs install](https://github.com/joyent/node/wiki/installation)
 
 ### Python modules
 
@@ -93,9 +89,6 @@ Ensure the sdk tools and platforms-tools directories are in your path.
   ```
   sudo npm install -g ios-sim ios-deploy
   ```
-
-
-
 
 #### Desktop
 

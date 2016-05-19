@@ -85,12 +85,17 @@ Ensure the sdk tools and platforms-tools directories are in your path.
 
 #### iOS
 
-- [XCode](https://developer.apple.com/xcode/)
+- [Xcode 6](https://developer.apple.com/downloads/)
+
+  As today (May-2016) Fieldtrip Open uses Cordova 4.3.1 which relies in Xcode 6.4 libraries, if you have a more updated version of Xcode both versions can co-exist, just download the ```.dmg```, and rename it to ```Xcode6``` before moving it into the ```Applications``` directory.
 - Command-line utilities for the iOS Simulator.
 
   ```
   sudo npm install -g ios-sim ios-deploy
   ```
+
+
+
 
 #### Desktop
 

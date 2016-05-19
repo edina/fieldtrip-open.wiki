@@ -172,6 +172,6 @@ $ git clone git@github.com:edina/fieldtrip-open.git
 ## Install
 
 ```
-$ fab install_project
+$ fab install_project:{platform}
 $ Provide location of config file > etc/config.example
 ```

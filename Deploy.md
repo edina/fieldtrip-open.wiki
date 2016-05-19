@@ -3,7 +3,7 @@
 
 - [Deploy](#deploy)
   - [Android](#android)
-  - [IOS](#ios)
+  - [iOS](#ios)
 - [Release](#release)
   - [Android](#android-1)
     - [Create a private key](#create-a-private-key)
@@ -11,7 +11,7 @@
     - [Perform Release](#perform-release)
       - [Options](#options)
     - [Use play store console for testers](#use-play-store-console-for-testers)
-  - [IOS](#ios-1)
+  - [iOS](#ios-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -26,7 +26,7 @@ The following will deploy the app onto a device plugged into the USB.
 $ fab deploy_android
 ```
 
-### IOS
+### iOS
 
 ```
 $ fab deploy_ios
@@ -66,6 +66,10 @@ This creates a signed app and copies apks to machines defined by hosts value in 
 
 Create a google group that is going to be your testers and add this community to your app inside the play store console.
 
-### IOS
+### iOS
 
-TODO
+It is expected to do the releases using [Xcode 6](https://github.com/edina/fieldtrip-open/wiki/install#ios), with the project installed for iOS run ```fab build_ios``` in the project directory that will refresh the templates, configuration files and the cordova project.
+Open ```{runtime}/platforms/ios/{project_name}.xcodeproj``` in Xcode 6, once there you can follow the standard steps for uploading the app to the iTunes connect, prepare the test flight and finally release as documented in this articles:
+* [Setup initial app information in app store](https://github.com/edina/crowdsurvey/wiki/Setup-initial-app-information-in-app-store)
+* [Uploading an app to iTunes Connect](https://github.com/edina/crowdsurvey/wiki/Uploading-an-app-to-iTunes-Connect)
+* [Distribute an app with TestFlight](https://github.com/edina/crowdsurvey/wiki/Distribute-app-with-Testflight)

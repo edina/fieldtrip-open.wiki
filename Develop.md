@@ -6,6 +6,7 @@
   - [Plugins](#plugins)
     - [Cordova](#cordova)
     - [Fieldtrip](#fieldtrip)
+  - [App icons, splash screens and code patches](#app-icons-splash-screens-and-code-patches)
   - [Templates](#templates)
     - [Add New Button](#add-new-button)
     - [Add Header Button](#add-header-button)

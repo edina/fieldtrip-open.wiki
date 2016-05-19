@@ -78,6 +78,24 @@ The json file theme/project.json will define a list of plugins the project wishe
 
 For details on fieldtrip plugin development see [plugin development documentation](#plugins-1).
 
+## App icons, splash screens and code patches
+Each platform has a specific directory structure, we mirror that structure into the ```project/platforms``` directory in order to customise some aspects of the app, primarily for adding custom icons and splash screens but also for patching or adding code.
+Every time the ```fab install_project:{platform}``` or the ```update_app:{platform}``` is executed, the content of ```project/platforms/{platform}``` is copied into the ```{runtime}/platforms/{platform}``` directory.
+
+
+### Icons and Splash Screens
+The easiest way of doing this is checking the ```{runtime}/platforms``` and copy the files to override into the ```project/platforms``` always preserving the directory structure. 
+Alternatively, you can check the each platform configuration files to find where the assets are expected.
+* Android
+{runtime}/platforms/android/AndroidManifest.xml
+* iOS
+{runtime}/platforms/ios/{project_name}/{project_name}-Info.plist
+
+### Code patches
+* iOS
+
+  [Patching](https://github.com/edina/fieldtrip-cobweb-project/commit/d4cd7a6b9d852ce5cce62e98a5d9251228b00ef3) the MainViewController in order to add padding into the webview is recommended.
+
 ## Templates
 
 All HTML in fieldtrip open is [templated](https://github.com/edina/fieldtrip-open/tree/master/src/templates) with the core providing bare bone templates and data json files as a starting point for a project. In addition, plugins can also provide templates and default data files for new pages that they wish to introduce to the app. It is the role of the project to provide the content of the main landing pages that diverge from the default layout.

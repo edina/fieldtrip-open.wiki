@@ -83,7 +83,7 @@ Ensure the sdk tools and platforms-tools directories are in your path.
 
 - [Xcode 6](https://developer.apple.com/downloads/)
 
-  As today (May-2016) Fieldtrip Open uses Cordova 4.3.1 which relies in Xcode 6.4 libraries, if you have a more updated version of Xcode both versions can co-exist, just download the ```.dmg```, and rename it to ```Xcode6``` before moving it into the ```Applications``` directory.
+  As of today (May-2016) Fieldtrip Open uses Cordova 4.3.1 which relies in Xcode 6.4 libraries, if you have a more updated version of Xcode both versions can co-exist, just download the ```.dmg```, and rename it to ```Xcode6``` before moving it into the ```Applications``` directory.  To avoid errors, if you already have another version of Xcode on your machine, you may have to first open it and then close down any open projects you have, then close that version of Xcode.  Now you should be able to open XCode6.
 - Command-line utilities for the iOS Simulator.
 
   ```

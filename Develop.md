@@ -178,6 +178,9 @@ For overriding/getting rid of elements on the core system (e.g. the footer on in
 
 For a fuller example see: https://github.com/edina/spatial-memories/blob/master/src/templates/index.json.
 
+### Internationalisation
+
+
 ### Generate HTML
 
 The generate_html fabric task will need to be run after a change to templates or data files:

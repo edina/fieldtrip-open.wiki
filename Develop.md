@@ -85,7 +85,7 @@ Every time the ```fab install_project:{platform}``` or the ```update_app:{platfo
 
 
 ### Icons and Splash Screens
-The easiest way of doing this is checking the ```{runtime}/platforms``` and copy the files to override into the ```project/platforms``` always preserving the directory structure. 
+The easiest way of doing this is checking the ```{runtime}/platforms``` and copy the files to override into the ```project/platforms``` always preserving the directory structure.
 Alternatively, you can check the each platform configuration files to find where the assets are expected.
 * Android
 {runtime}/platforms/android/AndroidManifest.xml
@@ -180,6 +180,147 @@ For a fuller example see: https://github.com/edina/spatial-memories/blob/master/
 
 ### Internationalisation
 
+#### Basics
+
+The project uses the [i18next jQuery plugin](https://github.com/i18next/jquery-i18next) of the [i18next](http://i18next.com/) library for handling the internationalisation of app.
+
+For every component of the app (core, project and plugins) the locales are stored in the `src/locales/` directory of each one and the translations are grouped by language and namespaces in a key/value json and stored using the `{lang}/{namespace}.json` convention.
+
+```
+fieldtrip-open
+├── src
+│   └── locales
+│       ├── el
+│       │   ├── common.json
+│       │   └── index.json
+│       ├── en
+│       │   ├── common.json
+│       │   └── index.json
+│       └── es
+│           ├── common.json
+│           └── index.json
+├── project
+│   └── src
+│       └── locales
+│           ├── el
+│           │   ├── common.json
+│           │   └── index.json
+│           ├── en
+│           │   ├── common.json
+│           │   └── index.json
+│           └── es
+│               ├── common.json
+│               └── index.json
+└── plugins
+        └── project
+            └── src
+                 └── locales
+                     ├── el
+                     │   ├── common.json
+                     │   └── index.json
+                     ├── en
+                     │   ├── common.json
+                     │   └── index.json
+                     └── es
+                         ├── common.json
+                         └── index.json
+```
+
+When the app is built the translations are merged under the `www/locales/` directory using the following order from lesser to higher priority: `core` > `plugins` > `project`. Also, a `catalog.json` will be created listing the languages and namespaces available.
+
+#### Creating a new language for the core
+
+In order to create a new language and listing it correctly as a language use the following procedure:
+
+1. Create directory for the language under `src/locales` using the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code.
+
+2. In that directory create a `common.json` file with a property `language_name` holding the name of the new language.
+
+For example for starting the Welsh language translations create:
+
+- src/locales/cy/common.json
+```
+{
+    "language_name": "Cymraeg"
+}
+```
+
+#### Creating a new translation string
+
+ The most important fact to know when creating or updating templates for the app is that the resulting html after compiling the templates should contain the `data-i18n` property in each DOM element to be translated, the value should be `namespace:translation_string_name`, a simple example is the string `Exit` which is stored in the `common` namespace,
+
+ 1. Create or update the `exit` property for the English language (app's default language) in the `common.json` file.
+
+- fieldtrip-open/src/locales/en/common.json
+```
+{
+    "exit": "Exit"
+}
+```
+
+2. Add other language translations, this can be done manually editing the appropriate file or using the [Transifex](i18n) service.
+
+- fieldtrip-open/src/locales/es/common.json
+```
+{
+    "exit": "Salir"
+}
+```
+
+3. Use in the templates, for example a button with the label `Exit`:
+
+```
+<a data-i18n="common:exit" data-role="button"><a>
+```
+
+#### Merging the translations
+
+There is a fabric task that can be executed to update the runtime locales manually:
+```
+$ fab merge_locales
+```
+
+### Advanced examples
+
+Combining templates and translations results in more complex patters used in the app.
+
+#### Adding a default value to the DOM
+With English as a default language it make sense to add a default string into the DOM elements.
+
+1. In the template
+
+- src/templates/map.html
+```
+<h2 data-i18n="{{sections.title.i18n}}">{{sections.title.en}}</h2>
+```
+
+2. In the variables for the template
+
+- src/templates/map.json
+```
+"body": {
+    "section1": {
+        "title": {
+            "i18n": "map:section_maps",
+            "en": "Maps"
+        }
+    }
+}
+```
+
+3. In the locales
+- src/locales/en/map.json
+```
+{
+    "section_maps": "Maps"
+}
+```
+- src/locales/es/map.json
+```
+{
+    "section_maps": "Mapas"
+}
+```
 
 ### Generate HTML
 

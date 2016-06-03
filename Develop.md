@@ -269,17 +269,17 @@ For example for starting the Welsh language translations create:
     ```
 
 2. Add other language translations, this can be done manually editing the appropriate file or using the [Transifex](i18n) service (fieldtrip-open/src/locales/es/common.json).
-```
-{
-    "exit": "Salir"
-}
-```
+    ```
+    {
+        "exit": "Salir"
+    }
+    ```
 
 3. Use in the templates, for example a button with the label `Exit`:
 
-```
-<a data-i18n="common:exit" data-role="button"><a>
-```
+    ```
+    <a data-i18n="common:exit" data-role="button"><a>
+    ```
 
 #### Merging the translations
 
@@ -295,40 +295,36 @@ Combining templates and translations results in more complex patters used in the
 #### Adding a default value to the DOM
 With English as a default language it make sense to add a default string into the DOM elements.
 
-1. In the template
+1. In the template (src/templates/map.html)
+    ```
+    <h2 data-i18n="{{sections.title.i18n}}">{{sections.title.en}}</h2>
+    ```
 
-- src/templates/map.html
-```
-<h2 data-i18n="{{sections.title.i18n}}">{{sections.title.en}}</h2>
-```
-
-2. In the variables for the template
-
-- src/templates/map.json
-```
-"body": {
-    "section1": {
-        "title": {
-            "i18n": "map:section_maps",
-            "en": "Maps"
+2. In the variables for the template (src/templates/map.json)
+    ```
+    "body": {
+        "section1": {
+            "title": {
+                "i18n": "map:section_maps",
+                "en": "Maps"
+            }
         }
     }
-}
-```
+    ```
 
 3. In the locales
-- src/locales/en/map.json
-```
-{
-    "section_maps": "Maps"
-}
-```
-- src/locales/es/map.json
-```
-{
-    "section_maps": "Mapas"
-}
-```
+* src/locales/en/map.json
+    ```
+    {
+        "section_maps": "Maps"
+    }
+    ```
+* src/locales/es/map.json
+    ```
+    {
+        "section_maps": "Mapas"
+    }
+    ```
 
 ### Generate HTML
 

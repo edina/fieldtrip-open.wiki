@@ -22,7 +22,6 @@
       - [Merging the translations](#merging-the-translations)
       - [Advanced examples](#advanced-examples)
         - [Adding a default value to the DOM](#adding-a-default-value-to-the-dom)
-  - [{{sections.title.en}}](#sectionstitleen)
     - [Generate HTML](#generate-html)
   - [Examples](#examples)
 - [Plugins](#plugins-1)

@@ -243,7 +243,7 @@ When the app is built the translations are merged under the `www/locales/` direc
 
 In order to create a new language and listing it correctly as a language use the following procedure:
 
-1. Create directory for the language under `src/locales` using the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code.
+1. Create a directory for the language under `src/locales` using the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) language code.
 
 2. In that directory create a `common.json` file with a property `language_name` holding the name of the new language.
 
@@ -274,7 +274,7 @@ For example for starting the Welsh language translations create:
     }
     ```
 
-3. Use in the templates, for example a button with the label `Exit`:
+3. Use it in the templates, for example a button with the label `Exit`:
 
     ```
     <a data-i18n="common:exit" data-role="button"><a>

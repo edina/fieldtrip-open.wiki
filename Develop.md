@@ -20,8 +20,8 @@
       - [Creating a new language for the core](#creating-a-new-language-for-the-core)
       - [Creating a new translation string](#creating-a-new-translation-string)
       - [Merging the translations](#merging-the-translations)
-    - [Advanced examples](#advanced-examples)
-      - [Adding a default value to the DOM](#adding-a-default-value-to-the-dom)
+      - [Advanced examples](#advanced-examples)
+        - [Adding a default value to the DOM](#adding-a-default-value-to-the-dom)
   - [{{sections.title.en}}](#sectionstitleen)
     - [Generate HTML](#generate-html)
   - [Examples](#examples)
@@ -288,9 +288,9 @@ There is a fabric task that can be executed to update the runtime locales manual
 $ fab merge_locales
 ```
 
-### Advanced examples
+#### Advanced examples
 
-Combining templates and translations results in more complex patters used in the app.
+Combining templates and translations allows to use more complex patterns in the app.
 
 #### Adding a default value to the DOM
 With English as a default language it make sense to add a default string into the DOM elements.

@@ -313,18 +313,18 @@ With English as a default language it make sense to add a default string into th
     ```
 
 3. In the locales
-* src/locales/en/map.json
-    ```
-    {
-        "section_maps": "Maps"
-    }
-    ```
-* src/locales/es/map.json
-    ```
-    {
-        "section_maps": "Mapas"
-    }
-    ```
+  * src/locales/en/map.json
+  ```
+  {
+      "section_maps": "Maps"
+  }
+  ```
+  * src/locales/es/map.json
+  ```
+  {
+      "section_maps": "Mapas"
+  }
+  ```
 
 ### Generate HTML
 

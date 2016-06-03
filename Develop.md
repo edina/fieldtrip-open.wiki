@@ -1,17 +1,28 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Projects](#projects)
   - [Theme](#theme)
   - [Plugins](#plugins)
     - [Cordova](#cordova)
     - [Fieldtrip](#fieldtrip)
   - [App icons, splash screens and code patches](#app-icons-splash-screens-and-code-patches)
+    - [Icons and Splash Screens](#icons-and-splash-screens)
+    - [Code patches](#code-patches)
   - [Templates](#templates)
     - [Add New Button](#add-new-button)
     - [Add Header Button](#add-header-button)
     - [Add New Footer Tab](#add-new-footer-tab)
     - [Removing Elements](#removing-elements)
+    - [Internationalisation](#internationalisation)
+      - [Basics](#basics)
+      - [Creating a new language for the core](#creating-a-new-language-for-the-core)
+      - [Creating a new translation string](#creating-a-new-translation-string)
+      - [Merging the translations](#merging-the-translations)
+    - [Advanced examples](#advanced-examples)
+      - [Adding a default value to the DOM](#adding-a-default-value-to-the-dom)
+  - [{{sections.title.en}}](#sectionstitleen)
     - [Generate HTML](#generate-html)
   - [Examples](#examples)
 - [Plugins](#plugins-1)
@@ -24,7 +35,8 @@
   - [Release Instructions](#release-instructions)
     - [Install Dependencies](#install-dependencies)
     - [Patch, Minor or Major](#patch-minor-or-major)
-    - [First Time Setup](#first-time-setup)
+    - [Interactive Prompts](#interactive-prompts)
+    - [First Time Set-up](#first-time-set-up)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -249,18 +261,14 @@ For example for starting the Welsh language translations create:
 
  The most important fact to know when creating or updating templates for the app is that the resulting html after compiling the templates should contain the `data-i18n` property in each DOM element to be translated, the value should be `namespace:translation_string_name`, a simple example is the string `Exit` which is stored in the `common` namespace,
 
- 1. Create or update the `exit` property for the English language (app's default language) in the `common.json` file.
-
-- fieldtrip-open/src/locales/en/common.json
+ 1. Create or update the `exit` property for the English language (app's default language) in the `common.json` file (fieldtrip-open/src/locales/en/common.json).
 ```
 {
     "exit": "Exit"
 }
 ```
 
-2. Add other language translations, this can be done manually editing the appropriate file or using the [Transifex](i18n) service.
-
-- fieldtrip-open/src/locales/es/common.json
+2. Add other language translations, this can be done manually editing the appropriate file or using the [Transifex](i18n) service (fieldtrip-open/src/locales/es/common.json).
 ```
 {
     "exit": "Salir"

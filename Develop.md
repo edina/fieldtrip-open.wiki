@@ -261,7 +261,7 @@ For example for starting the Welsh language translations create:
 
  The most important fact to know when creating or updating templates for the app is that the resulting html after compiling the templates should contain the `data-i18n` property in each DOM element to be translated, the value should be `namespace:translation_string_name`, a simple example is the string `Exit` which is stored in the `common` namespace,
 
- 1. Create or update the `exit` property for the English language (app's default language) in the `common.json` file (fieldtrip-open/src/locales/en/common.json).
+1. Create or update the `exit` property for the English language (app's default language) in the `common.json` file (fieldtrip-open/src/locales/en/common.json).
 ```
 {
     "exit": "Exit"

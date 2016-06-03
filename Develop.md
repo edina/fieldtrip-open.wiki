@@ -292,7 +292,7 @@ $ fab merge_locales
 
 Combining templates and translations allows to use more complex patterns in the app.
 
-#### Adding a default value to the DOM
+##### Adding a default value to the DOM
 With English as a default language it make sense to add a default string into the DOM elements.
 
 1. In the template (src/templates/map.html)

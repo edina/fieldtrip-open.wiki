@@ -171,7 +171,7 @@ $ git clone git@github.com:edina/fieldtrip-open.git
 
 ## Configure
 
-The Fieldtrip Open build process requires an INI configuration file as an input. The options are documented [here](https://github.com/edina/fieldtrip-open/wiki/Configure) and an example can be found [here](https://github.com/edina/fieldtrip-open/blob/master/etc/config.example).
+The Fieldtrip Open build process requires an INI configuration file as an input. The options are documented [here](https://github.com/edina/fieldtrip-open/wiki/Configuration) and an example can be found [here](https://github.com/edina/fieldtrip-open/blob/master/etc/config.example).
 
 ## Install
 

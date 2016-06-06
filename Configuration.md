@@ -13,7 +13,7 @@ location| The source of the configuration file.  If the config file is to be sha
 location_port | If `location` requires a non default SSH port, this can be provided here.
 project | The git repository of FTOpen project/theme
 runtime_dir | The directory of the FTOpen app runtime, e.g it will installed at `$HOME/local/<runtime_dir>`. To specify the full path, define the `target` in the install_project task, e.g: `fab install_project:/path/to/app`
-author_email | Defines  the `author email` in [cordova config.xml](https://cordova.apache.org/docs/en/4.0.0/config_ref)/index.html) file.
+author_email | Defines  the `author email` in [cordova config.xml](https://cordova.apache.org/docs/en/4.0.0/config_ref/index.html) file.
 url | Defines the `access href` in cordova config.xml file.
 access_urls | Defines the `access origin` in cordova config.xml file.
 

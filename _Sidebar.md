@@ -6,8 +6,6 @@
 
 [Develop](https://github.com/edina/fieldtrip-open/wiki/Develop)
 
-[Fieldtrip Open Enhancement Proposals](https://github.com/edina/fieldtrip-open/wiki/Fieldtrip-Open-Enhancement-Proposals)
-
 [Install](https://github.com/edina/fieldtrip-open/wiki/Install)
 
 [Internal](https://github.com/edina/fieldtrip-open/wiki/Internal)

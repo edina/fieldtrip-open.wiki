@@ -4,7 +4,7 @@ The following documents the sections in the file.
 
 ### install
 
-This option controls how the app installed.
+This option controls how the app is installed.
 
 Name | Notes |
 -----------|----------|

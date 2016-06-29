@@ -81,6 +81,8 @@ As the geofences are geographic features a simple way to represent them is using
   }
 }
 ```
+## Note
+A `geofences` Array item is created in localStorage and the geofences stored as JSON objects.
 
 ## References
 * https://developer.android.com/training/location/geofencing.html

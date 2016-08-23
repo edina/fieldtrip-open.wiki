@@ -3,14 +3,13 @@ To set up the development environment on GNU Linux or MAC, see [dependency notes
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Dependencies](#dependencies)
-  - [Python and NodeJS](#python-and-nodejs)
   - [GNU Linux](#gnu-linux)
     - [Debian / Ubuntu](#debian--ubuntu)
   - [OSX](#osx)
     - [Macports](#macports)
     - [Brew](#brew)
-  - [Nodejs (preferably installed locally)](#nodejs-preferably-installed-locally)
   - [Python modules](#python-modules)
   - [Target Platforms](#target-platforms)
     - [Android](#android)
@@ -25,6 +24,7 @@ To set up the development environment on GNU Linux or MAC, see [dependency notes
     - [Apache](#apache)
   - [Login to VM](#login-to-vm)
   - [Setup git](#setup-git)
+- [Configure](#configure)
 - [Install](#install)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

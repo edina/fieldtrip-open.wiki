@@ -73,7 +73,6 @@ sudo pip install beautifulsoup4 configparser fabric html5lib jinja2 lxml request
 ### Target Platforms
 
 #### Android
-Add OSX and iOS sections to the dependencies doc
 
 [Android install](http://developer.android.com/sdk/index.html)
 
